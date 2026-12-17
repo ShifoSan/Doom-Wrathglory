@@ -1,0 +1,60 @@
+name: Unzip Milestone 5 Archive
+
+on:
+  workflow_dispatch:
+    inputs:
+      extract_dir:
+        description: 'Target directory for extracted files (default: repo root)'
+        required: false
+        default: '.'
+        type: string
+      delete_zip:
+        description: 'Remove the zip file after extracting'
+        required: false
+        default: false
+        type: boolean
+  push:
+    branches:
+      - main
+    paths:
+      - 'Doom_Wrathglory_Milestone5_v0.9.3.zip'
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Unzip Doom_Wrathglory_Milestone5_v0.9.3.zip
+        env:
+          ZIP_FILE: Doom_Wrathglory_Milestone5_v0.9.3.zip
+          TARGET_DIR: ${{ inputs.extract_dir || '.' }}
+          DELETE_ZIP: ${{ inputs.delete_zip || false }}
+        run: |
+          if [ ! -f "$ZIP_FILE" ]; then
+            echo "Error: $ZIP_FILE not found in repository root."
+            exit 1
+          fi
+
+          mkdir -p "$TARGET_DIR"
+          unzip -o "$ZIP_FILE" -d "$TARGET_DIR"
+
+          if [ "$DELETE_ZIP" = "true" ]; then
+            rm -f "$ZIP_FILE"
+          fi
+
+      - name: Commit and push extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Extract Doom_Wrathglory_Milestone5_v0.9.3.zip"
+            git push
+          fi
