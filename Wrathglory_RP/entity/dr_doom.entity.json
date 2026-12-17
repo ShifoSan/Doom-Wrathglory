@@ -1,0 +1,56 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "doom:dr_doom",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/dr_doom",
+        "impact": "textures/entity/dr_doom_impact"
+      },
+      "geometry": {
+        "default": "geometry.dr_doom"
+      },
+      "animations": {
+        "idle": "animation.dr_doom.idle",
+        "walk": "animation.dr_doom.walk",
+        "cast_magic": "animation.dr_doom.cast_magic",
+        "hover": "animation.dr_doom.hover",
+        "hover_idle": "animation.dr_doom.hover_idle",
+        "hover_move": "animation.dr_doom.hover_move",
+        "hover_elevation": "animation.dr_doom.hover_elevation",
+        "dodge_ascend": "animation.dr_doom.dodge_ascend",
+        "summon_ascend": "animation.dr_doom.summon_ascend",
+        "summon_gaze": "animation.dr_doom.summon_gaze",
+        "heavy_strike": "animation.dr_doom.heavy_strike",
+        "melee_attack": "animation.dr_doom.melee_attack",
+        "phase_shift": "animation.dr_doom.phase_shift",
+        "kneel_speech": "animation.dr_doom.kneel_speech",
+        "kneel_wait": "animation.dr_doom.kneel_wait",
+        "finale_hover": "animation.dr_doom.finale_hover",
+        "finale_lift": "animation.dr_doom.finale_lift",
+        "finale_slam": "animation.dr_doom.finale_slam",
+        "finale_orb": "animation.dr_doom.finale_orb",
+        "look_at_target": "animation.dr_doom.look_at_target",
+        "general": "controller.animation.dr_doom.general",
+        "combat": "controller.animation.dr_doom.combat"
+      },
+      "scripts": {
+        "scale": "1.18",
+        "animate": [
+          "general",
+          "combat"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.dr_doom_boss"
+      ],
+      "spawn_egg": {
+        "texture": "doom_spawn_egg",
+        "texture_index": 0
+      }
+    }
+  }
+}

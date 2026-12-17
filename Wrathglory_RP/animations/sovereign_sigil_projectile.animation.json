@@ -1,0 +1,17 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.sovereign_sigil_projectile.spin": {
+      "loop": true,
+      "bones": {
+        "sigil": {
+          "rotation": [
+            "math.sin(query.life_time * 360) * 18",
+            "query.life_time * 640",
+            "math.cos(query.life_time * 360) * 18"
+          ]
+        }
+      }
+    }
+  }
+}

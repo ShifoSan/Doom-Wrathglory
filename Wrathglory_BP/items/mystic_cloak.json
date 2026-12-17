@@ -1,0 +1,46 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:item": {
+    "description": {
+      "identifier": "doom:mystic_cloak",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "doom_mystic_cloak",
+      "minecraft:display_name": {
+        "value": "item.doom:mystic_cloak.name"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:wearable": {
+        "slot": "slot.armor.chest",
+        "protection": 8
+      },
+      "minecraft:durability": {
+        "max_durability": 2400
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": [
+              "minecraft:emerald_block"
+            ],
+            "repair_amount": "context.other->q.remaining_durability + 800"
+          },
+          {
+            "items": [
+              "doom:rifa"
+            ],
+            "repair_amount": "context.other->q.remaining_durability + 1200"
+          }
+        ]
+      },
+      "minecraft:enchantable": {
+        "value": 18,
+        "slot": "armor_torso"
+      },
+      "minecraft:rarity": "epic"
+    }
+  }
+}

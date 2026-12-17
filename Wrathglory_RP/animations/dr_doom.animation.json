@@ -1,0 +1,1769 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.dr_doom.idle": {
+      "loop": true,
+      "bones": {
+        "body": {
+          "rotation": [
+            "math.sin(query.life_time * 90) * 0.8",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-3 + math.sin(query.life_time * 90) * 1.5",
+            0,
+            "4 + math.cos(query.life_time * 90) * 1.0"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-3 - math.sin(query.life_time * 90) * 1.5",
+            0,
+            "-4 - math.cos(query.life_time * 90) * 1.0"
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "4 + math.sin(query.life_time * 120) * 2.5",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "3 + math.sin(query.life_time * 120 - 50) * 3.5",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "3 + math.sin(query.life_time * 120 - 100) * 4.5",
+            0,
+            0
+          ]
+        },
+        "tunic_front": {
+          "rotation": [
+            "-2 + math.sin(query.life_time * 120) * 1.2",
+            0,
+            0
+          ]
+        },
+        "tunic_back": {
+          "rotation": [
+            "2 - math.sin(query.life_time * 120) * 1.2",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.walk": {
+      "loop": true,
+      "anim_time_update": "query.modified_distance_moved",
+      "bones": {
+        "body": {
+          "rotation": [
+            "3",
+            "math.sin(query.modified_distance_moved * 38.17) * 2.5",
+            0
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "math.cos(query.modified_distance_moved * 38.17) * 36.0 * query.modified_move_speed",
+            0,
+            0
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "-math.cos(query.modified_distance_moved * 38.17) * 36.0 * query.modified_move_speed",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-math.cos(query.modified_distance_moved * 38.17) * 18.0 * query.modified_move_speed",
+            0,
+            5
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "math.cos(query.modified_distance_moved * 38.17) * 18.0 * query.modified_move_speed",
+            0,
+            -5
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "10 + query.modified_move_speed * 18 + math.sin(query.life_time * 180) * 3",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "6 + query.modified_move_speed * 12 + math.sin(query.life_time * 180 - 60) * 4",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "6 + query.modified_move_speed * 10 + math.sin(query.life_time * 180 - 120) * 5",
+            0,
+            0
+          ]
+        },
+        "tunic_front": {
+          "rotation": [
+            "-10 - math.abs(math.cos(query.modified_distance_moved * 38.17)) * 18 * query.modified_move_speed",
+            0,
+            0
+          ]
+        },
+        "tunic_back": {
+          "rotation": [
+            "10 + math.abs(math.cos(query.modified_distance_moved * 38.17)) * 16 * query.modified_move_speed",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.cast_magic": {
+      "animation_length": 1.0,
+      "bones": {
+        "body": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.25": [
+              -5,
+              -18,
+              0
+            ],
+            "0.6": [
+              -5,
+              -18,
+              0
+            ],
+            "1.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              4
+            ],
+            "0.25": [
+              -88,
+              -10,
+              8
+            ],
+            "0.6": [
+              -92,
+              -10,
+              5
+            ],
+            "1.0": [
+              0,
+              0,
+              4
+            ]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -4
+            ],
+            "0.25": [
+              15,
+              0,
+              -20
+            ],
+            "0.6": [
+              15,
+              0,
+              -20
+            ],
+            "1.0": [
+              0,
+              0,
+              -4
+            ]
+          }
+        },
+        "cape_top": {
+          "rotation": {
+            "0.0": [
+              5,
+              0,
+              0
+            ],
+            "0.25": [
+              28,
+              0,
+              0
+            ],
+            "0.6": [
+              24,
+              0,
+              0
+            ],
+            "1.0": [
+              5,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_mid": {
+          "rotation": {
+            "0.0": [
+              4,
+              0,
+              0
+            ],
+            "0.25": [
+              18,
+              0,
+              0
+            ],
+            "1.0": [
+              4,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_bottom": {
+          "rotation": {
+            "0.0": [
+              4,
+              0,
+              0
+            ],
+            "0.25": [
+              16,
+              0,
+              0
+            ],
+            "1.0": [
+              4,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.dr_doom.hover": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "5 + math.sin(query.life_time * 160) * 1.8",
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-12",
+            0,
+            "18 + math.sin(query.life_time * 160) * 3"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-12",
+            0,
+            "-18 - math.sin(query.life_time * 160) * 3"
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "12 + math.sin(query.life_time * 160) * 2",
+            0,
+            4
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "6 - math.sin(query.life_time * 160) * 2",
+            0,
+            -4
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "18 + math.sin(query.life_time * 200) * 5",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "14 + math.sin(query.life_time * 200 - 60) * 6",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "14 + math.sin(query.life_time * 200 - 120) * 8",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.look_at_target": {
+      "loop": true,
+      "bones": {
+        "head": {
+          "relative_to": {
+            "rotation": "entity"
+          },
+          "rotation": [
+            "query.target_x_rotation + 6",
+            "query.target_y_rotation",
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.melee_attack": {
+      "animation_length": 0.55,
+      "bones": {
+        "body": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.15": [
+              -6,
+              22,
+              0
+            ],
+            "0.32": [
+              10,
+              -28,
+              0
+            ],
+            "0.55": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [
+              -3,
+              0,
+              4
+            ],
+            "0.15": [
+              -118,
+              -18,
+              22
+            ],
+            "0.32": [
+              -24,
+              34,
+              -12
+            ],
+            "0.55": [
+              -3,
+              0,
+              4
+            ]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [
+              -3,
+              0,
+              -4
+            ],
+            "0.15": [
+              16,
+              0,
+              -14
+            ],
+            "0.32": [
+              -18,
+              0,
+              -16
+            ],
+            "0.55": [
+              -3,
+              0,
+              -4
+            ]
+          }
+        },
+        "cape_top": {
+          "rotation": {
+            "0.0": [
+              5,
+              0,
+              0
+            ],
+            "0.22": [
+              24,
+              0,
+              0
+            ],
+            "0.55": [
+              5,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_mid": {
+          "rotation": {
+            "0.0": [
+              4,
+              0,
+              0
+            ],
+            "0.28": [
+              18,
+              0,
+              0
+            ],
+            "0.55": [
+              4,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_bottom": {
+          "rotation": {
+            "0.0": [
+              4,
+              0,
+              0
+            ],
+            "0.34": [
+              16,
+              0,
+              0
+            ],
+            "0.55": [
+              4,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.dr_doom.phase_shift": {
+      "animation_length": 2.0,
+      "bones": {
+        "root": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.4": [
+              0,
+              8,
+              0
+            ],
+            "1.5": [
+              0,
+              10,
+              0
+            ],
+            "2.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "body": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              0
+            ],
+            "0.35": [
+              10,
+              0,
+              0
+            ],
+            "0.85": [
+              -12,
+              0,
+              0
+            ],
+            "1.55": [
+              -10,
+              0,
+              0
+            ],
+            "2.0": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [
+              -3,
+              0,
+              4
+            ],
+            "0.35": [
+              -35,
+              25,
+              -18
+            ],
+            "0.85": [
+              -125,
+              -20,
+              48
+            ],
+            "1.55": [
+              -115,
+              -15,
+              42
+            ],
+            "2.0": [
+              -3,
+              0,
+              4
+            ]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [
+              -3,
+              0,
+              -4
+            ],
+            "0.35": [
+              -35,
+              -25,
+              18
+            ],
+            "0.85": [
+              -125,
+              20,
+              -48
+            ],
+            "1.55": [
+              -115,
+              15,
+              -42
+            ],
+            "2.0": [
+              -3,
+              0,
+              -4
+            ]
+          }
+        },
+        "cape_top": {
+          "rotation": {
+            "0.0": [
+              5,
+              0,
+              0
+            ],
+            "0.85": [
+              44,
+              0,
+              0
+            ],
+            "1.55": [
+              38,
+              0,
+              0
+            ],
+            "2.0": [
+              5,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_mid": {
+          "rotation": {
+            "0.0": [
+              4,
+              0,
+              0
+            ],
+            "0.95": [
+              32,
+              0,
+              0
+            ],
+            "1.6": [
+              26,
+              0,
+              0
+            ],
+            "2.0": [
+              4,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_bottom": {
+          "rotation": {
+            "0.0": [
+              4,
+              0,
+              0
+            ],
+            "1.05": [
+              28,
+              0,
+              0
+            ],
+            "1.65": [
+              22,
+              0,
+              0
+            ],
+            "2.0": [
+              4,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.dr_doom.summon_ascend": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 190) * 1.4",
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            "-20 + math.sin(query.life_time * 160) * 1.5",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-24 + math.sin(query.life_time * 140) * 1.2",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            0,
+            0,
+            "88 + math.sin(query.life_time * 220) * 2.5"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            0,
+            0,
+            "-88 - math.sin(query.life_time * 220) * 2.5"
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "12 + math.sin(query.life_time * 180) * 2.5",
+            0,
+            15
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "12 - math.sin(query.life_time * 180) * 2.5",
+            0,
+            -15
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "40 + math.sin(query.life_time * 260) * 6",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "28 + math.sin(query.life_time * 260 - 60) * 8",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "24 + math.sin(query.life_time * 260 - 120) * 10",
+            0,
+            0
+          ]
+        },
+        "tunic_front": {
+          "rotation": [
+            "-18 + math.sin(query.life_time * 240) * 4",
+            0,
+            0
+          ]
+        },
+        "tunic_back": {
+          "rotation": [
+            "22 - math.sin(query.life_time * 240) * 4",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.summon_gaze": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 180) * 1.0",
+            0
+          ]
+        },
+        "body": {
+          "rotation": [
+            5,
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            -18,
+            0,
+            "24 + math.sin(query.life_time * 180) * 2"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            -18,
+            0,
+            "-24 - math.sin(query.life_time * 180) * 2"
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            12,
+            0,
+            8
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            8,
+            0,
+            -8
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "26 + math.sin(query.life_time * 230) * 5",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "18 + math.sin(query.life_time * 230 - 60) * 6",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "16 + math.sin(query.life_time * 230 - 120) * 8",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.heavy_strike": {
+      "animation_length": 0.7,
+      "bones": {
+        "body": {
+          "rotation": {
+            "0.0": [
+              0,
+              18,
+              0
+            ],
+            "0.16": [
+              -10,
+              38,
+              0
+            ],
+            "0.30": [
+              14,
+              -44,
+              0
+            ],
+            "0.52": [
+              6,
+              -24,
+              0
+            ],
+            "0.7": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [
+              -20,
+              0,
+              18
+            ],
+            "0.16": [
+              -128,
+              -32,
+              42
+            ],
+            "0.30": [
+              -42,
+              58,
+              -18
+            ],
+            "0.52": [
+              -24,
+              28,
+              -8
+            ],
+            "0.7": [
+              -3,
+              0,
+              4
+            ]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -8
+            ],
+            "0.16": [
+              22,
+              0,
+              -24
+            ],
+            "0.30": [
+              -28,
+              0,
+              -26
+            ],
+            "0.7": [
+              -3,
+              0,
+              -4
+            ]
+          }
+        },
+        "cape_top": {
+          "rotation": {
+            "0.0": [
+              12,
+              0,
+              0
+            ],
+            "0.30": [
+              42,
+              0,
+              0
+            ],
+            "0.7": [
+              5,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_mid": {
+          "rotation": {
+            "0.0": [
+              10,
+              0,
+              0
+            ],
+            "0.35": [
+              30,
+              0,
+              0
+            ],
+            "0.7": [
+              4,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_bottom": {
+          "rotation": {
+            "0.0": [
+              8,
+              0,
+              0
+            ],
+            "0.40": [
+              24,
+              0,
+              0
+            ],
+            "0.7": [
+              4,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.dr_doom.hover_idle": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "21 + math.sin(query.life_time * 85) * 4.5",
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            "2 + math.sin(query.life_time * 85) * 1.2",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-8 + math.sin(query.life_time * 85) * 2.0",
+            0,
+            "15 + math.cos(query.life_time * 85) * 2.5"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-8 - math.sin(query.life_time * 85) * 2.0",
+            0,
+            "-15 - math.cos(query.life_time * 85) * 2.5"
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "11 + math.sin(query.life_time * 90) * 2.5",
+            0,
+            5
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "6 - math.sin(query.life_time * 90) * 2.5",
+            0,
+            -5
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "16 + math.sin(query.life_time * 135) * 4.0",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "12 + math.sin(query.life_time * 135 - 55) * 5.0",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "12 + math.sin(query.life_time * 135 - 110) * 6.5",
+            0,
+            0
+          ]
+        },
+        "tunic_front": {
+          "rotation": [
+            "-6 + math.sin(query.life_time * 120) * 2.0",
+            0,
+            0
+          ]
+        },
+        "tunic_back": {
+          "rotation": [
+            "10 - math.sin(query.life_time * 120) * 2.0",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.hover_move": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "23 + math.sin(query.life_time * 100) * 4.5",
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            "11 + math.sin(query.life_time * 100) * 1.5",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "12 + math.sin(query.life_time * 110) * 2.5",
+            0,
+            "18 + math.cos(query.life_time * 110) * 2.5"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "12 - math.sin(query.life_time * 110) * 2.5",
+            0,
+            "-18 - math.cos(query.life_time * 110) * 2.5"
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "28 + math.sin(query.life_time * 120) * 3.5",
+            0,
+            6
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "21 - math.sin(query.life_time * 120) * 3.5",
+            0,
+            -6
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "32 + math.sin(query.life_time * 190) * 5.0",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "24 + math.sin(query.life_time * 190 - 60) * 6.5",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "20 + math.sin(query.life_time * 190 - 120) * 8.0",
+            0,
+            0
+          ]
+        },
+        "tunic_front": {
+          "rotation": [
+            "-12 + math.sin(query.life_time * 160) * 3.0",
+            0,
+            0
+          ]
+        },
+        "tunic_back": {
+          "rotation": [
+            "20 - math.sin(query.life_time * 160) * 3.0",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.hover_elevation": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "21 + math.sin(query.life_time * 95) * 4.0",
+            0
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "16 + math.sin(query.life_time * 110) * 2.5",
+            0,
+            6
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "10 - math.sin(query.life_time * 110) * 2.5",
+            0,
+            -6
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.dodge_ascend": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 200) * 1.5",
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            "-10 + math.sin(query.life_time * 180) * 2.0",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-14",
+            0,
+            "34 + math.sin(query.life_time * 220) * 4.0"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-14",
+            0,
+            "-34 - math.sin(query.life_time * 220) * 4.0"
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "24 + math.sin(query.life_time * 180) * 3.0",
+            0,
+            10
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "16 - math.sin(query.life_time * 180) * 3.0",
+            0,
+            -10
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "36 + math.sin(query.life_time * 250) * 6.0",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "26 + math.sin(query.life_time * 250 - 60) * 7.5",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "22 + math.sin(query.life_time * 250 - 120) * 9.0",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.kneel_speech": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "-6.2 + math.sin(query.life_time * 130) * 0.35",
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            "24 + math.sin(query.life_time * 115) * 4.5",
+            "math.sin(query.life_time * 55) * 4.0",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "8 - math.sin(query.life_time * 75) * 14.0",
+            "math.sin(query.life_time * 60) * 6.0",
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-36 + math.sin(query.life_time * 115) * 5.0",
+            12,
+            "10"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-48 + math.cos(query.life_time * 115) * 4.0",
+            -28,
+            "-14"
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            -68,
+            0,
+            8
+          ],
+          "position": [
+            0,
+            3.5,
+            -2.5
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            62,
+            0,
+            -6
+          ],
+          "position": [
+            0,
+            2.5,
+            2.5
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "22 + math.sin(query.life_time * 120) * 2.5",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "18 + math.sin(query.life_time * 120 - 50) * 3.0",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "26 + math.sin(query.life_time * 120 - 100) * 3.5",
+            0,
+            0
+          ]
+        },
+        "tunic_front": {
+          "rotation": [
+            -36,
+            0,
+            0
+          ]
+        },
+        "tunic_back": {
+          "rotation": [
+            30,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.kneel_wait": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "-6.6 + math.sin(query.life_time * 95) * 0.25",
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            "32 + math.sin(query.life_time * 95) * 2.0",
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "26 + math.sin(query.life_time * 95) * 2.5",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            -42,
+            10,
+            8
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            -52,
+            -24,
+            -12
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            -70,
+            0,
+            8
+          ],
+          "position": [
+            0,
+            3.5,
+            -2.5
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            64,
+            0,
+            -6
+          ],
+          "position": [
+            0,
+            2.5,
+            2.5
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "18 + math.sin(query.life_time * 95) * 2.0",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            16,
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            28,
+            0,
+            0
+          ]
+        },
+        "tunic_front": {
+          "rotation": [
+            -40,
+            0,
+            0
+          ]
+        },
+        "tunic_back": {
+          "rotation": [
+            32,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.finale_hover": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 130) * 1.8",
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            "-4 + math.sin(query.life_time * 130) * 1.2",
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-18",
+            0,
+            "24 + math.sin(query.life_time * 140) * 2.5"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-18",
+            0,
+            "-24 - math.sin(query.life_time * 140) * 2.5"
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            "12 + math.sin(query.life_time * 140) * 2.0",
+            0,
+            8
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            "8 - math.sin(query.life_time * 140) * 2.0",
+            0,
+            -8
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "26 + math.sin(query.life_time * 200) * 5.0",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "20 + math.sin(query.life_time * 200 - 60) * 6.5",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "18 + math.sin(query.life_time * 200 - 120) * 8.0",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.finale_lift": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 165) * 1.5",
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            "-8 + math.sin(query.life_time * 150) * 1.2",
+            -12,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-126 + math.sin(query.life_time * 220) * 3.0",
+            -8,
+            "12 + math.cos(query.life_time * 220) * 2.0"
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            12,
+            0,
+            -24
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            14,
+            0,
+            9
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            8,
+            0,
+            -9
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "36 + math.sin(query.life_time * 240) * 6.0",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "26 + math.sin(query.life_time * 240 - 60) * 7.5",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "24 + math.sin(query.life_time * 240 - 120) * 9.0",
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "animation.dr_doom.finale_slam": {
+      "animation_length": 0.9,
+      "bones": {
+        "waist": {
+          "rotation": {
+            "0.0": [
+              -14,
+              -12,
+              0
+            ],
+            "0.22": [
+              24,
+              16,
+              0
+            ],
+            "0.55": [
+              16,
+              10,
+              0
+            ],
+            "0.9": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "rightArm": {
+          "rotation": {
+            "0.0": [
+              -142,
+              -10,
+              14
+            ],
+            "0.22": [
+              -18,
+              26,
+              -6
+            ],
+            "0.55": [
+              -24,
+              16,
+              -2
+            ],
+            "0.9": [
+              -10,
+              0,
+              12
+            ]
+          }
+        },
+        "leftArm": {
+          "rotation": {
+            "0.0": [
+              18,
+              0,
+              -26
+            ],
+            "0.22": [
+              -22,
+              0,
+              -32
+            ],
+            "0.9": [
+              -10,
+              0,
+              -16
+            ]
+          }
+        },
+        "cape_top": {
+          "rotation": {
+            "0.0": [
+              38,
+              0,
+              0
+            ],
+            "0.25": [
+              54,
+              0,
+              0
+            ],
+            "0.9": [
+              24,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_mid": {
+          "rotation": {
+            "0.0": [
+              28,
+              0,
+              0
+            ],
+            "0.32": [
+              42,
+              0,
+              0
+            ],
+            "0.9": [
+              18,
+              0,
+              0
+            ]
+          }
+        },
+        "cape_bottom": {
+          "rotation": {
+            "0.0": [
+              24,
+              0,
+              0
+            ],
+            "0.38": [
+              36,
+              0,
+              0
+            ],
+            "0.9": [
+              16,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "animation.dr_doom.finale_orb": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 120) * 1.4",
+            0
+          ]
+        },
+        "waist": {
+          "rotation": [
+            -6,
+            0,
+            0
+          ]
+        },
+        "rightArm": {
+          "rotation": [
+            "-94 + math.sin(query.life_time * 160) * 2.5",
+            -14,
+            14
+          ]
+        },
+        "leftArm": {
+          "rotation": [
+            "-76 + math.cos(query.life_time * 160) * 2.5",
+            14,
+            -14
+          ]
+        },
+        "rightLeg": {
+          "rotation": [
+            10,
+            0,
+            6
+          ]
+        },
+        "leftLeg": {
+          "rotation": [
+            6,
+            0,
+            -6
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "32 + math.sin(query.life_time * 220) * 6.0",
+            0,
+            0
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "24 + math.sin(query.life_time * 220 - 60) * 7.5",
+            0,
+            0
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "22 + math.sin(query.life_time * 220 - 120) * 9.0",
+            0,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

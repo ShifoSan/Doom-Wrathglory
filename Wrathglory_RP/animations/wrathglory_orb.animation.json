@@ -1,0 +1,65 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.wrathglory_orb.spin": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 160) * 2.2",
+            0
+          ],
+          "scale": "query.property('doom:orb_charging') ? (1.32 + math.sin(query.life_time * 950) * 0.16) : (1.0 + math.sin(query.life_time * 180) * 0.06)"
+        },
+        "core": {
+          "rotation": [
+            "query.life_time * (query.property('doom:orb_charging') ? 280 : 90)",
+            "query.life_time * (query.property('doom:orb_charging') ? 450 : 150)",
+            0
+          ]
+        },
+        "inner_shell": {
+          "rotation": [
+            "-query.life_time * (query.property('doom:orb_charging') ? 210 : 65)",
+            "query.life_time * (query.property('doom:orb_charging') ? 320 : 110)",
+            "query.life_time * 75"
+          ]
+        },
+        "ring_a": {
+          "rotation": [
+            "42 + query.life_time * (query.property('doom:orb_charging') ? 340 : 95)",
+            "query.life_time * (query.property('doom:orb_charging') ? 480 : 155)",
+            24
+          ]
+        },
+        "ring_b": {
+          "rotation": [
+            "-38 - query.life_time * (query.property('doom:orb_charging') ? 290 : 80)",
+            "-query.life_time * (query.property('doom:orb_charging') ? 520 : 130)",
+            -32
+          ]
+        },
+        "ring_c": {
+          "rotation": [
+            "math.sin(query.life_time * 160) * 26",
+            "query.life_time * (query.property('doom:orb_charging') ? 620 : 190)",
+            "math.cos(query.life_time * 160) * 26"
+          ]
+        },
+        "shards": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 240) * 1.8",
+            0
+          ],
+          "rotation": [
+            "math.sin(query.life_time * 120) * 14",
+            "-query.life_time * (query.property('doom:orb_charging') ? 360 : 115)",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

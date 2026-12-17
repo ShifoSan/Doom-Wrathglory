@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "doom:sovereign_sigil_projectile",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/items/sovereign_sigil"
+      },
+      "geometry": {
+        "default": "geometry.sovereign_sigil_projectile"
+      },
+      "animations": {
+        "spin": "animation.sovereign_sigil_projectile.spin"
+      },
+      "scripts": {
+        "scale": "0.95",
+        "animate": [
+          "spin"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.sovereign_sigil_projectile"
+      ]
+    }
+  }
+}

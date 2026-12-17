@@ -1,0 +1,48 @@
+{
+  "resource_pack_name": "wrathglory",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "doom_spawn_egg": {
+      "textures": "textures/items/doom_spawn_egg"
+    },
+    "doombot_spawn_egg": {
+      "textures": "textures/items/doombot_spawn_egg"
+    },
+    "doom_sovereign_sigil": {
+      "textures": "textures/items/sovereign_sigil"
+    },
+    "doom_rifa": {
+      "textures": "textures/items/rifa"
+    },
+    "doom_authrift": {
+      "textures": "textures/items/authrift_icon"
+    },
+    "doom_pik": {
+      "textures": "textures/items/pik"
+    },
+    "doom_grute_rune": {
+      "textures": "textures/items/grute_rune"
+    },
+    "doom_gruwail_rune": {
+      "textures": "textures/items/gruwail_rune"
+    },
+    "doom_grudge_rune": {
+      "textures": "textures/items/grudge_rune"
+    },
+    "gnarlfin_spawn_egg": {
+      "textures": "textures/items/gnarlfin_spawn_egg"
+    },
+    "yelplure_spawn_egg": {
+      "textures": "textures/items/yelplure_spawn_egg"
+    },
+    "doom_shunstone_boots": {
+      "textures": "textures/items/shunstone_boots_icon"
+    },
+    "doom_gnarl_tether": {
+      "textures": "textures/items/gnarl_tether_icon"
+    },
+    "doom_mystic_cloak": {
+      "textures": "textures/items/mystic_cloak_icon"
+    }
+  }
+}

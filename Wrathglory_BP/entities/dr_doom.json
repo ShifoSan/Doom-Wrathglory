@@ -1,0 +1,511 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "doom:dr_doom",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false,
+      "properties": {
+        "doom:state": {
+          "type": "enum",
+          "values": [
+            "idle",
+            "summoning",
+            "summon_gaze",
+            "heavy_strike",
+            "combat",
+            "casting",
+            "hovering",
+            "dodging",
+            "phase_shift",
+            "kneeling",
+            "kneel_wait",
+            "finale_hover",
+            "finale_lift",
+            "finale_slam",
+            "finale_orb",
+            "defeated"
+          ],
+          "default": "idle",
+          "client_sync": true
+        },
+        "doom:phase": {
+          "type": "int",
+          "range": [
+            1,
+            3
+          ],
+          "default": 1,
+          "client_sync": true
+        },
+        "doom:shield_active": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "doom:open_sky": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        },
+        "doom:impact_frame": {
+          "type": "bool",
+          "default": false,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "doom:hitbox_ground": {
+        "minecraft:collision_box": {
+          "width": 0.85,
+          "height": 2.25
+        }
+      },
+      "doom:hitbox_hover": {
+        "minecraft:collision_box": {
+          "width": 0.95,
+          "height": 3.15
+        }
+      },
+      "doom:vulnerable": {
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "fall",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "fire",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "fire_tick",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "lava",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "magma",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "drowning",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "suffocation",
+              "deals_damage": "no"
+            },
+            {
+              "cause": "lightning",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "doom:invulnerable": {
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "all",
+              "deals_damage": "no"
+            }
+          ]
+        }
+      },
+      "doom:ai_active": {
+        "minecraft:physics": {
+          "has_gravity": true,
+          "has_collision": true
+        },
+        "minecraft:behavior.float": {
+          "priority": 0
+        },
+        "minecraft:behavior.hurt_by_target": {
+          "priority": 1
+        },
+        "minecraft:behavior.melee_box_attack": {
+          "priority": 2,
+          "speed_multiplier": 1.22,
+          "track_target": true,
+          "reach_multiplier": 1.38
+        },
+        "minecraft:behavior.nearest_attackable_target": {
+          "priority": 3,
+          "within_radius": 48.0,
+          "must_see": false,
+          "reselect_targets": true,
+          "entity_types": [
+            {
+              "filters": {
+                "test": "is_family",
+                "subject": "other",
+                "value": "player"
+              },
+              "max_dist": 48.0
+            }
+          ]
+        },
+        "minecraft:behavior.random_stroll": {
+          "priority": 5,
+          "speed_multiplier": 0.75
+        },
+        "minecraft:behavior.look_at_player": {
+          "priority": 6,
+          "look_distance": 16.0,
+          "probability": 0.05
+        },
+        "minecraft:behavior.random_look_around": {
+          "priority": 7
+        }
+      },
+      "doom:ai_locked": {
+        "minecraft:physics": {
+          "has_gravity": false,
+          "has_collision": false
+        }
+      },
+      "doom:phase_1": {
+        "minecraft:movement": {
+          "value": 0.35
+        },
+        "minecraft:attack": {
+          "damage": 12
+        }
+      },
+      "doom:phase_2": {
+        "minecraft:movement": {
+          "value": 0.39
+        },
+        "minecraft:attack": {
+          "damage": 15
+        }
+      },
+      "doom:phase_3": {
+        "minecraft:movement": {
+          "value": 0.43
+        },
+        "minecraft:attack": {
+          "damage": 18
+        }
+      },
+      "doom:finale_awaiting_blow": {
+        "minecraft:damage_sensor": {
+          "triggers": [
+            {
+              "cause": "all",
+              "deals_damage": "no"
+            }
+          ]
+        },
+        "minecraft:physics": {
+          "has_gravity": true,
+          "has_collision": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "dr_doom",
+          "doom_boss",
+          "boss",
+          "monster",
+          "mob"
+        ]
+      },
+      "minecraft:health": {
+        "value": 700,
+        "max": 700
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.9
+      },
+      "minecraft:boss": {
+        "name": "\u00a72\u00a7lDr. Doom \u00a77\u2014 \u00a7aWrathglory",
+        "should_darken_sky": true,
+        "hud_range": 64
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0,
+        "breathes_air": true,
+        "breathes_water": true,
+        "breathes_lava": true,
+        "breathes_solids": true
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:can_climb": {},
+      "minecraft:navigation.walk": {
+        "can_path_over_water": true,
+        "avoid_damage_blocks": false,
+        "can_open_doors": true,
+        "can_break_doors": true
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:persistent": {},
+      "minecraft:follow_range": {
+        "value": 64,
+        "max": 64
+      },
+      "minecraft:experience_reward": {
+        "on_death": "500"
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "doom:vulnerable",
+            "doom:ai_active",
+            "doom:phase_1",
+            "doom:hitbox_ground"
+          ]
+        },
+        "set_property": {
+          "doom:phase": 1,
+          "doom:state": "combat",
+          "doom:shield_active": false,
+          "doom:open_sky": false,
+          "doom:impact_frame": false
+        }
+      },
+      "doom:start_cutscene": {
+        "remove": {
+          "component_groups": [
+            "doom:vulnerable",
+            "doom:ai_active",
+            "doom:hitbox_hover"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:invulnerable",
+            "doom:ai_locked",
+            "doom:phase_1",
+            "doom:hitbox_ground"
+          ]
+        },
+        "set_property": {
+          "doom:phase": 1,
+          "doom:state": "summoning",
+          "doom:shield_active": false,
+          "doom:open_sky": false,
+          "doom:impact_frame": false
+        }
+      },
+      "doom:end_cutscene": {
+        "remove": {
+          "component_groups": [
+            "doom:invulnerable",
+            "doom:ai_locked"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:vulnerable",
+            "doom:ai_active"
+          ]
+        },
+        "set_property": {
+          "doom:state": "combat"
+        }
+      },
+      "doom:lock_airborne": {
+        "remove": {
+          "component_groups": [
+            "doom:ai_active"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:ai_locked"
+          ]
+        }
+      },
+      "doom:unlock_airborne": {
+        "remove": {
+          "component_groups": [
+            "doom:ai_locked"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:ai_active"
+          ]
+        }
+      },
+      "doom:set_open_sky": {
+        "remove": {
+          "component_groups": [
+            "doom:hitbox_ground"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:hitbox_hover"
+          ]
+        },
+        "set_property": {
+          "doom:open_sky": true
+        }
+      },
+      "doom:clear_open_sky": {
+        "remove": {
+          "component_groups": [
+            "doom:hitbox_hover"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:hitbox_ground"
+          ]
+        },
+        "set_property": {
+          "doom:open_sky": false
+        }
+      },
+      "doom:enter_phase_1": {
+        "remove": {
+          "component_groups": [
+            "doom:phase_2",
+            "doom:phase_3"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:phase_1"
+          ]
+        },
+        "set_property": {
+          "doom:phase": 1
+        }
+      },
+      "doom:enter_phase_2": {
+        "remove": {
+          "component_groups": [
+            "doom:phase_1",
+            "doom:phase_3"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:phase_2"
+          ]
+        },
+        "set_property": {
+          "doom:phase": 2
+        }
+      },
+      "doom:enter_phase_3": {
+        "remove": {
+          "component_groups": [
+            "doom:phase_1",
+            "doom:phase_2"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:phase_3"
+          ]
+        },
+        "set_property": {
+          "doom:phase": 3
+        }
+      },
+      "doom:set_invulnerable": {
+        "remove": {
+          "component_groups": [
+            "doom:vulnerable"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:invulnerable"
+          ]
+        }
+      },
+      "doom:clear_invulnerable": {
+        "remove": {
+          "component_groups": [
+            "doom:invulnerable"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:vulnerable"
+          ]
+        }
+      },
+      "doom:start_finale": {
+        "remove": {
+          "component_groups": [
+            "doom:vulnerable",
+            "doom:ai_active",
+            "doom:hitbox_hover"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:invulnerable",
+            "doom:ai_locked",
+            "doom:hitbox_ground"
+          ]
+        },
+        "set_property": {
+          "doom:state": "kneeling",
+          "doom:shield_active": false,
+          "doom:open_sky": false,
+          "doom:impact_frame": false
+        }
+      },
+      "doom:await_finisher": {
+        "remove": {
+          "component_groups": [
+            "doom:ai_locked",
+            "doom:vulnerable",
+            "doom:ai_active",
+            "doom:hitbox_hover"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:finale_awaiting_blow",
+            "doom:hitbox_ground"
+          ]
+        },
+        "set_property": {
+          "doom:state": "kneel_wait"
+        }
+      },
+      "doom:enter_finale_airborne": {
+        "remove": {
+          "component_groups": [
+            "doom:finale_awaiting_blow",
+            "doom:vulnerable",
+            "doom:ai_active"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:invulnerable",
+            "doom:ai_locked",
+            "doom:hitbox_ground"
+          ]
+        },
+        "set_property": {
+          "doom:state": "finale_hover"
+        }
+      }
+    }
+  }
+}

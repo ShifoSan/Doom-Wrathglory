@@ -1,0 +1,57 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "doom:ocularite",
+      "menu_category": {
+        "category": "nature"
+      },
+      "states": {
+        "doom:light": [
+          0,
+          7
+        ]
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.35
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 4.0
+      },
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "doom:ocularite",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#EEE6DA",
+      "minecraft:light_dampening": 15,
+      "minecraft:light_emission": 0
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('doom:light') == 0",
+        "components": {
+          "minecraft:light_emission": 0
+        }
+      },
+      {
+        "condition": "q.block_state('doom:light') == 7",
+        "components": {
+          "minecraft:light_emission": 7,
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "doom:ocularite",
+              "render_method": "opaque",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}

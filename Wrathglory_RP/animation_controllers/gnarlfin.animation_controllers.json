@@ -1,0 +1,72 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.gnarlfin.general": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": [
+            "idle"
+          ],
+          "transitions": [
+            {
+              "hanging": "q.property('doom:state') == 'hanging'"
+            },
+            {
+              "grabbing": "q.property('doom:state') == 'grabbing' || q.property('doom:state') == 'reeling'"
+            },
+            {
+              "hopping": "q.property('doom:state') == 'hopping' || q.modified_move_speed > 0.08"
+            }
+          ],
+          "blend_transition": 0.16
+        },
+        "hopping": {
+          "animations": [
+            "hop"
+          ],
+          "transitions": [
+            {
+              "hanging": "q.property('doom:state') == 'hanging'"
+            },
+            {
+              "grabbing": "q.property('doom:state') == 'grabbing' || q.property('doom:state') == 'reeling'"
+            },
+            {
+              "idle": "q.property('doom:state') == 'idle' && q.modified_move_speed <= 0.08"
+            }
+          ],
+          "blend_transition": 0.14
+        },
+        "hanging": {
+          "animations": [
+            "hang"
+          ],
+          "transitions": [
+            {
+              "grabbing": "q.property('doom:state') == 'grabbing' || q.property('doom:state') == 'reeling'"
+            },
+            {
+              "idle": "q.property('doom:state') != 'hanging'"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "grabbing": {
+          "animations": [
+            "grab"
+          ],
+          "transitions": [
+            {
+              "hanging": "q.property('doom:state') == 'hanging'"
+            },
+            {
+              "idle": "q.property('doom:state') != 'grabbing' && q.property('doom:state') != 'reeling'"
+            }
+          ],
+          "blend_transition": 0.12
+        }
+      }
+    }
+  }
+}

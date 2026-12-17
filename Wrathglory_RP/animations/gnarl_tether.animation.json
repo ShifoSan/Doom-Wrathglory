@@ -1,0 +1,74 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.doom_gnarl_tether.third_person": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            86,
+            0,
+            0
+          ],
+          "position": [
+            0,
+            1.5,
+            -2.0
+          ],
+          "scale": 0.9
+        }
+      }
+    },
+    "animation.doom_gnarl_tether.first_person": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [
+            168,
+            -76,
+            12
+          ],
+          "position": [
+            2.4,
+            2.2,
+            -3.8
+          ],
+          "scale": 0.78
+        }
+      }
+    },
+    "animation.doom_gnarl_tether.idle": {
+      "loop": true,
+      "bones": {
+        "rope_spool": {
+          "rotation": [
+            "math.sin(q.life_time * 90) * 6",
+            0,
+            0
+          ]
+        },
+        "prong_front": {
+          "rotation": [
+            "math.sin(q.life_time * 120) * 2.5",
+            0,
+            0
+          ]
+        },
+        "prong_back_left": {
+          "rotation": [
+            "math.sin(q.life_time * 120) * 2.5",
+            120,
+            0
+          ]
+        },
+        "prong_back_right": {
+          "rotation": [
+            "math.sin(q.life_time * 120) * 2.5",
+            -120,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

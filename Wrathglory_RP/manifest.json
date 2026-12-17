@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Doom: Wrathglory RP (v0.9.3)",
+    "description": "Milestone 5 RP (v0.9.3): Added 3D Gnarl-Tether grappling hook & crisp taut tether rope VFX, and radiant animated Pale-Gold Beacon Rift block (doom:citadel_portal) for the Tower-to-Citadel Hanging Portal.",
+    "uuid": "a4d9f120-7c3b-4e8a-91d2-501f8a2b0101",
+    "version": [
+      0,
+      9,
+      3
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a4d9f120-7c3b-4e8a-91d2-501f8a2b0102",
+      "version": [
+        0,
+        9,
+        3
+      ]
+    }
+  ]
+}

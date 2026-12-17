@@ -1,0 +1,389 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.doom_authrift_projectile.fly_spin": {
+      "loop": true,
+      "bones": {
+        "spin_pivot": {
+          "rotation": [
+            "query.life_time * 2640",
+            0,
+            0
+          ]
+        },
+        "head_energy_core": {
+          "scale": [
+            "1.06 + math.sin(query.life_time * 900) * 0.08",
+            "1.06 + math.sin(query.life_time * 900) * 0.08",
+            "1.06 + math.sin(query.life_time * 900) * 0.05"
+          ]
+        },
+        "head_front_anvil": {
+          "position": [
+            0,
+            "math.sin(query.life_time * 420) * 0.25",
+            -2.9
+          ]
+        },
+        "head_back_anvil": {
+          "position": [
+            0,
+            "math.cos(query.life_time * 420) * 0.25",
+            2.9
+          ]
+        },
+        "head_band_front": {
+          "position": [
+            0,
+            0,
+            -1.5
+          ]
+        },
+        "head_band_back": {
+          "position": [
+            0,
+            0,
+            1.5
+          ]
+        },
+        "head_side_east": {
+          "position": [
+            1.8,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            -4
+          ]
+        },
+        "head_side_west": {
+          "position": [
+            -1.8,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            4
+          ]
+        },
+        "head_top_plate": {
+          "position": [
+            0,
+            1.9,
+            0
+          ]
+        },
+        "head_bottom_plate": {
+          "position": [
+            0,
+            -0.25,
+            0
+          ]
+        }
+      }
+    },
+    "animation.doom_authrift_projectile.return_spin": {
+      "loop": true,
+      "bones": {
+        "spin_pivot": {
+          "rotation": [
+            "-query.life_time * 3480",
+            0,
+            "math.sin(query.life_time * 900) * 8"
+          ]
+        },
+        "head_energy_core": {
+          "scale": [
+            "1.12 + math.sin(query.life_time * 1100) * 0.08",
+            "1.12 + math.sin(query.life_time * 1100) * 0.08",
+            "1.12 + math.sin(query.life_time * 1100) * 0.06"
+          ]
+        },
+        "head_front_anvil": {
+          "position": [
+            0,
+            0,
+            -3.1
+          ]
+        },
+        "head_back_anvil": {
+          "position": [
+            0,
+            0,
+            3.1
+          ]
+        },
+        "head_band_front": {
+          "position": [
+            0,
+            0,
+            -1.6
+          ]
+        },
+        "head_band_back": {
+          "position": [
+            0,
+            0,
+            1.6
+          ]
+        },
+        "head_side_east": {
+          "position": [
+            1.9,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            -6
+          ]
+        },
+        "head_side_west": {
+          "position": [
+            -1.9,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            6
+          ]
+        },
+        "head_top_plate": {
+          "position": [
+            0,
+            2.0,
+            0
+          ]
+        },
+        "head_bottom_plate": {
+          "position": [
+            0,
+            -0.3,
+            0
+          ]
+        }
+      }
+    },
+    "animation.doom_authrift_projectile.reconnect": {
+      "animation_length": 0.45,
+      "bones": {
+        "spin_pivot": {
+          "rotation": {
+            "0.0": [
+              120,
+              0,
+              0
+            ],
+            "0.16": [
+              18,
+              0,
+              0
+            ],
+            "0.34": [
+              0,
+              0,
+              0
+            ],
+            "0.45": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_energy_core": {
+          "scale": {
+            "0.0": [
+              1.15,
+              1.15,
+              1.15
+            ],
+            "0.32": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "head_front_anvil": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              -3.0
+            ],
+            "0.24": [
+              0,
+              0,
+              -0.7
+            ],
+            "0.34": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_back_anvil": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              3.0
+            ],
+            "0.24": [
+              0,
+              0,
+              0.7
+            ],
+            "0.34": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_band_front": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              -1.55
+            ],
+            "0.22": [
+              0,
+              0,
+              -0.35
+            ],
+            "0.32": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_band_back": {
+          "position": {
+            "0.0": [
+              0,
+              0,
+              1.55
+            ],
+            "0.22": [
+              0,
+              0,
+              0.35
+            ],
+            "0.32": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_side_east": {
+          "position": {
+            "0.0": [
+              1.85,
+              0,
+              0
+            ],
+            "0.24": [
+              0.35,
+              0,
+              0
+            ],
+            "0.34": [
+              0,
+              0,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              -5
+            ],
+            "0.34": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_side_west": {
+          "position": {
+            "0.0": [
+              -1.85,
+              0,
+              0
+            ],
+            "0.24": [
+              -0.35,
+              0,
+              0
+            ],
+            "0.34": [
+              0,
+              0,
+              0
+            ]
+          },
+          "rotation": {
+            "0.0": [
+              0,
+              0,
+              5
+            ],
+            "0.34": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_top_plate": {
+          "position": {
+            "0.0": [
+              0,
+              1.95,
+              0
+            ],
+            "0.24": [
+              0,
+              0.4,
+              0
+            ],
+            "0.34": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "head_bottom_plate": {
+          "position": {
+            "0.0": [
+              0,
+              -0.25,
+              0
+            ],
+            "0.32": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

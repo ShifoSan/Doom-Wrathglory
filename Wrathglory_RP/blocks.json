@@ -1,0 +1,46 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "doom:badrock": {
+    "sound": "stone"
+  },
+  "doom:ocularite": {
+    "sound": "amethyst_block"
+  },
+  "doom:pellucidite": {
+    "sound": "glass"
+  },
+  "doom:shunstone": {
+    "sound": "stone"
+  },
+  "doom:void_canopy": {
+    "sound": "stone"
+  },
+  "doom:pallidstone": {
+    "sound": "stone"
+  },
+  "doom:watchstone": {
+    "sound": "stone"
+  },
+  "doom:void_veil": {
+    "sound": "stone"
+  },
+  "doom:urba_log": {
+    "sound": "wood"
+  },
+  "doom:urba_leaves": {
+    "sound": "grass"
+  },
+  "doom:urba_sapling": {
+    "sound": "grass"
+  },
+  "doom:lampadia_portal": {
+    "sound": "glass"
+  },
+  "doom:citadel_portal": {
+    "sound": "glass"
+  }
+}

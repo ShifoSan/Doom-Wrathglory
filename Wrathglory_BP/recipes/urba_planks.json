@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "doom:urba_log_to_planks"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "doom:urba_log"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "doom:urba_log"
+      }
+    ],
+    "result": {
+      "item": "minecraft:pale_oak_planks",
+      "count": 4
+    }
+  }
+}

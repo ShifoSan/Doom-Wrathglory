@@ -1,0 +1,444 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.gnarlfin.idle": {
+      "loop": true,
+      "bones": {
+        "body_root": {
+          "position": [
+            0,
+            "math.sin(q.life_time * 130) * 0.45",
+            0
+          ]
+        },
+        "pelvis": {
+          "rotation": [
+            "math.sin(q.life_time * 130) * 3.0",
+            0,
+            "math.cos(q.life_time * 95) * 2.5"
+          ]
+        },
+        "torso_lower": {
+          "rotation": [
+            "4 + math.sin(q.life_time * 130 - 30) * 3.5",
+            0,
+            0
+          ]
+        },
+        "torso_upper": {
+          "rotation": [
+            "-4 + math.sin(q.life_time * 130 - 60) * 3.5",
+            0,
+            0
+          ]
+        },
+        "tail_1": {
+          "rotation": [
+            "math.sin(q.life_time * 160) * 8",
+            "math.cos(q.life_time * 120) * 12",
+            0
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            "math.sin(q.life_time * 160 - 50) * 11",
+            "math.cos(q.life_time * 120 - 50) * 16",
+            0
+          ]
+        },
+        "tail_3": {
+          "rotation": [
+            "math.sin(q.life_time * 160 - 100) * 14",
+            "math.cos(q.life_time * 120 - 100) * 20",
+            0
+          ]
+        },
+        "fin_left": {
+          "rotation": [
+            0,
+            "math.sin(q.life_time * 220) * 14",
+            "math.cos(q.life_time * 220) * 8"
+          ]
+        },
+        "fin_right": {
+          "rotation": [
+            0,
+            "-math.sin(q.life_time * 220) * 14",
+            "-math.cos(q.life_time * 220) * 8"
+          ]
+        },
+        "eyelid_upper": {
+          "position": [
+            0,
+            "(math.sin(q.life_time * 55) > 0.96) ? -1.4 : 0",
+            0
+          ]
+        },
+        "eyelid_lower": {
+          "position": [
+            0,
+            "(math.sin(q.life_time * 55) > 0.96) ? 1.2 : 0",
+            0
+          ]
+        },
+        "jaw": {
+          "rotation": [
+            "2 + math.sin(q.life_time * 130) * 3",
+            0,
+            0
+          ]
+        },
+        "tongue_base": {
+          "position": [
+            0,
+            0,
+            2.2
+          ],
+          "scale": [
+            0.35,
+            0.35,
+            0.15
+          ]
+        },
+        "tongue_mid_1": {
+          "scale": [
+            0.2,
+            0.2,
+            0.1
+          ]
+        },
+        "tongue_mid_2": {
+          "scale": [
+            0.2,
+            0.2,
+            0.1
+          ]
+        },
+        "tongue_tip": {
+          "scale": [
+            0.2,
+            0.2,
+            0.1
+          ]
+        }
+      }
+    },
+    "animation.gnarlfin.hop": {
+      "loop": true,
+      "bones": {
+        "body_root": {
+          "position": [
+            0,
+            "math.max(0, math.sin(q.life_time * 540)) * 5.2 - 1.2",
+            0
+          ]
+        },
+        "leg_upper": {
+          "rotation": [
+            "math.sin(q.life_time * 540) * -28 + 14",
+            0,
+            0
+          ]
+        },
+        "leg_lower": {
+          "rotation": [
+            "math.sin(q.life_time * 540) * 42 - 18",
+            0,
+            0
+          ]
+        },
+        "foot": {
+          "rotation": [
+            "math.sin(q.life_time * 540) * -18 + 6",
+            0,
+            0
+          ]
+        },
+        "torso_lower": {
+          "rotation": [
+            "16 - math.sin(q.life_time * 540) * 12",
+            0,
+            0
+          ]
+        },
+        "torso_upper": {
+          "rotation": [
+            "-10 + math.sin(q.life_time * 540) * 8",
+            0,
+            0
+          ]
+        },
+        "tail_1": {
+          "rotation": [
+            "-18 + math.sin(q.life_time * 540) * 20",
+            0,
+            0
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            "-12 + math.sin(q.life_time * 540 - 45) * 24",
+            0,
+            0
+          ]
+        },
+        "tail_3": {
+          "rotation": [
+            "math.sin(q.life_time * 540 - 90) * 28",
+            0,
+            0
+          ]
+        },
+        "fin_left": {
+          "rotation": [
+            0,
+            18,
+            "math.sin(q.life_time * 540) * 20"
+          ]
+        },
+        "fin_right": {
+          "rotation": [
+            0,
+            -18,
+            "-math.sin(q.life_time * 540) * 20"
+          ]
+        },
+        "tongue_base": {
+          "position": [
+            0,
+            0,
+            2.2
+          ],
+          "scale": [
+            0.35,
+            0.35,
+            0.15
+          ]
+        },
+        "tongue_mid_1": {
+          "scale": [
+            0.2,
+            0.2,
+            0.1
+          ]
+        },
+        "tongue_mid_2": {
+          "scale": [
+            0.2,
+            0.2,
+            0.1
+          ]
+        },
+        "tongue_tip": {
+          "scale": [
+            0.2,
+            0.2,
+            0.1
+          ]
+        }
+      }
+    },
+    "animation.gnarlfin.hang": {
+      "loop": true,
+      "bones": {
+        "body_root": {
+          "rotation": [
+            "math.sin(q.life_time * 110) * 4.5",
+            "math.sin(q.life_time * 75) * 8",
+            "math.cos(q.life_time * 95) * 5.0"
+          ]
+        },
+        "leg_upper": {
+          "rotation": [
+            "24 + math.sin(q.life_time * 120) * 8",
+            0,
+            0
+          ]
+        },
+        "leg_lower": {
+          "rotation": [
+            "-34 + math.sin(q.life_time * 120 - 40) * 10",
+            0,
+            0
+          ]
+        },
+        "foot": {
+          "rotation": [
+            "18",
+            0,
+            0
+          ]
+        },
+        "tail_1": {
+          "rotation": [
+            "-28 + math.sin(q.life_time * 140) * 10",
+            "math.cos(q.life_time * 100) * 12",
+            0
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            "-20 + math.sin(q.life_time * 140 - 50) * 12",
+            "math.cos(q.life_time * 100 - 50) * 16",
+            0
+          ]
+        },
+        "tail_3": {
+          "rotation": [
+            "-14 + math.sin(q.life_time * 140 - 100) * 14",
+            "math.cos(q.life_time * 100 - 100) * 20",
+            0
+          ]
+        },
+        "neck": {
+          "rotation": [
+            -28,
+            0,
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            -52,
+            0,
+            0
+          ]
+        },
+        "jaw": {
+          "rotation": [
+            46,
+            0,
+            0
+          ]
+        },
+        "tongue_base": {
+          "rotation": [
+            -10,
+            0,
+            0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            "math.max(0.5, q.property('doom:tongue_len') * 1.78)"
+          ]
+        },
+        "tongue_mid_1": {
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tongue_mid_2": {
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tongue_tip": {
+          "scale": [
+            1.15,
+            1.15,
+            1.15
+          ]
+        }
+      }
+    },
+    "animation.gnarlfin.grab": {
+      "loop": true,
+      "bones": {
+        "pelvis": {
+          "rotation": [
+            "-12 + math.sin(q.life_time * 360) * 2.5",
+            0,
+            0
+          ]
+        },
+        "leg_upper": {
+          "rotation": [
+            -18,
+            0,
+            0
+          ]
+        },
+        "leg_lower": {
+          "rotation": [
+            24,
+            0,
+            0
+          ]
+        },
+        "torso_upper": {
+          "rotation": [
+            "-10",
+            0,
+            0
+          ]
+        },
+        "tail_1": {
+          "rotation": [
+            "-16",
+            "math.sin(q.life_time * 400) * 14",
+            0
+          ]
+        },
+        "tail_2": {
+          "rotation": [
+            "-10",
+            "math.sin(q.life_time * 400 - 60) * 18",
+            0
+          ]
+        },
+        "head": {
+          "rotation": [
+            "q.property('doom:tongue_pitch') * 0.65",
+            0,
+            0
+          ]
+        },
+        "jaw": {
+          "rotation": [
+            "52 + math.sin(q.life_time * 420) * 4",
+            0,
+            0
+          ]
+        },
+        "tongue_base": {
+          "rotation": [
+            "q.property('doom:tongue_pitch') * 0.35",
+            0,
+            0
+          ],
+          "scale": [
+            1.05,
+            1.05,
+            "math.max(0.5, q.property('doom:tongue_len') * 1.78)"
+          ]
+        },
+        "tongue_mid_1": {
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tongue_mid_2": {
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "tongue_tip": {
+          "scale": [
+            1.2,
+            1.2,
+            1.2
+          ]
+        }
+      }
+    }
+  }
+}

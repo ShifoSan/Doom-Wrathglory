@@ -1,0 +1,37 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "doom:gnarlfin",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/gnarlfin"
+      },
+      "geometry": {
+        "default": "geometry.latch_eel"
+      },
+      "animations": {
+        "idle": "animation.gnarlfin.idle",
+        "hop": "animation.gnarlfin.hop",
+        "hang": "animation.gnarlfin.hang",
+        "grab": "animation.gnarlfin.grab",
+        "general": "controller.animation.gnarlfin.general"
+      },
+      "scripts": {
+        "scale": "1.0",
+        "animate": [
+          "general"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.gnarlfin"
+      ],
+      "spawn_egg": {
+        "texture": "gnarlfin_spawn_egg",
+        "texture_index": 0
+      }
+    }
+  }
+}

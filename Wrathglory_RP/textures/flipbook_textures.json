@@ -1,0 +1,14 @@
+[
+  {
+    "flipbook_texture": "textures/blocks/lampadia_portal",
+    "atlas_tile": "doom_lampadia_portal",
+    "ticks_per_frame": 2,
+    "blend_frames": true
+  },
+  {
+    "flipbook_texture": "textures/blocks/citadel_portal",
+    "atlas_tile": "doom_citadel_portal",
+    "ticks_per_frame": 2,
+    "blend_frames": true
+  }
+]

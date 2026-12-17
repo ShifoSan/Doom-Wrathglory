@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "doom:arcane_bolt",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/arcane_bolt"
+      },
+      "geometry": {
+        "default": "geometry.arcane_bolt"
+      },
+      "animations": {
+        "spin": "animation.arcane_bolt.spin"
+      },
+      "scripts": {
+        "scale": "1.05",
+        "animate": [
+          "spin"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.arcane_bolt"
+      ]
+    }
+  }
+}

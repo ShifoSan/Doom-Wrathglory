@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "doom:mystic_cloak",
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "default": "textures/entity/doom_cloak",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.dr_doom_cloak"
+      },
+      "animations": {
+        "flow": "animation.doom_mystic_cloak.flow"
+      },
+      "scripts": {
+        "parent_setup": "v.chest_layer_visible = 0.0;",
+        "animate": [
+          "flow"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.doom_mystic_cloak"
+      ]
+    }
+  }
+}

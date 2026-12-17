@@ -1,0 +1,25 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "doom:shunstone_boots",
+      "materials": {
+        "default": "armor",
+        "enchanted": "armor_enchanted"
+      },
+      "textures": {
+        "default": "textures/entity/shunstone_boots_armor",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.shunstone_boots"
+      },
+      "scripts": {
+        "parent_setup": "v.boot_layer_visible = 0.0;"
+      },
+      "render_controllers": [
+        "controller.render.doom_shunstone_boots"
+      ]
+    }
+  }
+}

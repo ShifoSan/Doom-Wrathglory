@@ -1,0 +1,68 @@
+{
+  "format_version": "1.10.0",
+  "particle_effect": {
+    "description": {
+      "identifier": "doom:gravity_snare_ring",
+      "basic_render_parameters": {
+        "material": "particles_add",
+        "texture": "textures/particle/doom_particles"
+      }
+    },
+    "components": {
+      "minecraft:emitter_rate_steady": {
+        "spawn_rate": 38,
+        "max_particles": 56
+      },
+      "minecraft:emitter_lifetime_once": {
+        "active_time": 1.45
+      },
+      "minecraft:emitter_shape_point": {
+        "offset": [
+          0,
+          0.18,
+          0
+        ]
+      },
+      "minecraft:particle_lifetime_expression": {
+        "max_lifetime": "0.55"
+      },
+      "minecraft:particle_motion_parametric": {
+        "relative_position": [
+          "math.cos(variable.particle_random_1 * 360 + variable.particle_age * 160) * (3.35 - math.clamp(variable.emitter_age / 1.45, 0, 1) * 1.15) * (1.0 - 0.35 * (variable.particle_age / variable.particle_lifetime))",
+          "0.08 + variable.particle_age * 0.55",
+          "math.sin(variable.particle_random_1 * 360 + variable.particle_age * 160) * (3.35 - math.clamp(variable.emitter_age / 1.45, 0, 1) * 1.15) * (1.0 - 0.35 * (variable.particle_age / variable.particle_lifetime))"
+        ]
+      },
+      "minecraft:particle_appearance_billboard": {
+        "size": [
+          "0.32 + variable.particle_random_2 * 0.22",
+          "0.32 + variable.particle_random_2 * 0.22"
+        ],
+        "facing_camera_mode": "rotate_xyz",
+        "uv": {
+          "texture_width": 128,
+          "texture_height": 128,
+          "uv": [
+            0,
+            32
+          ],
+          "uv_size": [
+            32,
+            32
+          ]
+        }
+      },
+      "minecraft:particle_appearance_tinting": {
+        "color": {
+          "interpolant": "variable.particle_age / variable.particle_lifetime",
+          "gradient": {
+            "0.0": "#FF80FFCC",
+            "0.4": "#FF1BE890",
+            "0.85": "#CC0D8A5E",
+            "1.0": "#00053B28"
+          }
+        }
+      }
+    }
+  }
+}

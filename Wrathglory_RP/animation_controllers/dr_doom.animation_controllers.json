@@ -1,0 +1,580 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.dr_doom.general": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": [
+            "idle",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "kneeling": "query.property('doom:state') == 'kneeling'"
+            },
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "summoning": "query.property('doom:state') == 'summoning'"
+            },
+            {
+              "summon_gaze": "query.property('doom:state') == 'summon_gaze'"
+            },
+            {
+              "heavy_strike": "query.property('doom:state') == 'heavy_strike'"
+            },
+            {
+              "phase_shift": "query.property('doom:state') == 'phase_shift'"
+            },
+            {
+              "dodging": "query.property('doom:state') == 'dodging'"
+            },
+            {
+              "hovering": "query.property('doom:state') == 'hovering'"
+            },
+            {
+              "hover_casting": "query.property('doom:state') == 'casting' && query.property('doom:open_sky')"
+            },
+            {
+              "casting": "query.property('doom:state') == 'casting' && !query.property('doom:open_sky')"
+            },
+            {
+              "hover_move": "query.property('doom:open_sky') && query.modified_move_speed > 0.08"
+            },
+            {
+              "hover_idle": "query.property('doom:open_sky')"
+            },
+            {
+              "walk": "query.modified_move_speed > 0.08"
+            }
+          ],
+          "blend_transition": 0.22
+        },
+        "walk": {
+          "animations": [
+            "walk",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "kneeling": "query.property('doom:state') == 'kneeling'"
+            },
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "summoning": "query.property('doom:state') == 'summoning'"
+            },
+            {
+              "summon_gaze": "query.property('doom:state') == 'summon_gaze'"
+            },
+            {
+              "heavy_strike": "query.property('doom:state') == 'heavy_strike'"
+            },
+            {
+              "phase_shift": "query.property('doom:state') == 'phase_shift'"
+            },
+            {
+              "dodging": "query.property('doom:state') == 'dodging'"
+            },
+            {
+              "hovering": "query.property('doom:state') == 'hovering'"
+            },
+            {
+              "hover_casting": "query.property('doom:state') == 'casting' && query.property('doom:open_sky')"
+            },
+            {
+              "casting": "query.property('doom:state') == 'casting' && !query.property('doom:open_sky')"
+            },
+            {
+              "hover_move": "query.property('doom:open_sky') && query.modified_move_speed > 0.08"
+            },
+            {
+              "hover_idle": "query.property('doom:open_sky')"
+            },
+            {
+              "idle": "query.modified_move_speed <= 0.08"
+            }
+          ],
+          "blend_transition": 0.22
+        },
+        "hover_idle": {
+          "animations": [
+            "hover_idle",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "kneeling": "query.property('doom:state') == 'kneeling'"
+            },
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "summoning": "query.property('doom:state') == 'summoning'"
+            },
+            {
+              "summon_gaze": "query.property('doom:state') == 'summon_gaze'"
+            },
+            {
+              "heavy_strike": "query.property('doom:state') == 'heavy_strike'"
+            },
+            {
+              "phase_shift": "query.property('doom:state') == 'phase_shift'"
+            },
+            {
+              "dodging": "query.property('doom:state') == 'dodging'"
+            },
+            {
+              "hovering": "query.property('doom:state') == 'hovering'"
+            },
+            {
+              "hover_casting": "query.property('doom:state') == 'casting'"
+            },
+            {
+              "idle": "!query.property('doom:open_sky')"
+            },
+            {
+              "hover_move": "query.modified_move_speed > 0.08"
+            }
+          ],
+          "blend_transition": 0.28
+        },
+        "hover_move": {
+          "animations": [
+            "hover_move",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "kneeling": "query.property('doom:state') == 'kneeling'"
+            },
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "summoning": "query.property('doom:state') == 'summoning'"
+            },
+            {
+              "summon_gaze": "query.property('doom:state') == 'summon_gaze'"
+            },
+            {
+              "heavy_strike": "query.property('doom:state') == 'heavy_strike'"
+            },
+            {
+              "phase_shift": "query.property('doom:state') == 'phase_shift'"
+            },
+            {
+              "dodging": "query.property('doom:state') == 'dodging'"
+            },
+            {
+              "hovering": "query.property('doom:state') == 'hovering'"
+            },
+            {
+              "hover_casting": "query.property('doom:state') == 'casting'"
+            },
+            {
+              "walk": "!query.property('doom:open_sky')"
+            },
+            {
+              "hover_idle": "query.modified_move_speed <= 0.08"
+            }
+          ],
+          "blend_transition": 0.25
+        },
+        "dodging": {
+          "animations": [
+            "dodge_ascend",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "kneeling": "query.property('doom:state') == 'kneeling'"
+            },
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "phase_shift": "query.property('doom:state') == 'phase_shift'"
+            },
+            {
+              "hover_idle": "query.property('doom:state') != 'dodging' && query.property('doom:open_sky')"
+            },
+            {
+              "idle": "query.property('doom:state') != 'dodging' && !query.property('doom:open_sky')"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "summoning": {
+          "animations": [
+            "summon_ascend"
+          ],
+          "transitions": [
+            {
+              "summon_gaze": "query.property('doom:state') == 'summon_gaze'"
+            },
+            {
+              "heavy_strike": "query.property('doom:state') == 'heavy_strike'"
+            },
+            {
+              "idle": "query.property('doom:state') != 'summoning'"
+            }
+          ],
+          "blend_transition": 0.25
+        },
+        "summon_gaze": {
+          "animations": [
+            "summon_gaze",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "heavy_strike": "query.property('doom:state') == 'heavy_strike'"
+            },
+            {
+              "idle": "query.property('doom:state') != 'summon_gaze'"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "heavy_strike": {
+          "animations": [
+            "heavy_strike",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "idle": "query.all_animations_finished || query.property('doom:state') != 'heavy_strike'"
+            }
+          ],
+          "blend_transition": 0.08
+        },
+        "hovering": {
+          "animations": [
+            "hover",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "kneeling": "query.property('doom:state') == 'kneeling'"
+            },
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "phase_shift": "query.property('doom:state') == 'phase_shift'"
+            },
+            {
+              "hover_casting": "query.property('doom:state') == 'casting' && query.property('doom:open_sky')"
+            },
+            {
+              "casting": "query.property('doom:state') == 'casting' && !query.property('doom:open_sky')"
+            },
+            {
+              "hover_idle": "query.property('doom:state') != 'hovering' && query.property('doom:open_sky')"
+            },
+            {
+              "idle": "query.property('doom:state') != 'hovering' && !query.property('doom:open_sky')"
+            }
+          ],
+          "blend_transition": 0.25
+        },
+        "casting": {
+          "animations": [
+            "cast_magic",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "kneeling": "query.property('doom:state') == 'kneeling'"
+            },
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "idle": "query.all_animations_finished || query.property('doom:state') != 'casting'"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "hover_casting": {
+          "animations": [
+            "hover_elevation",
+            "cast_magic",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "kneeling": "query.property('doom:state') == 'kneeling'"
+            },
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "hover_idle": "query.all_animations_finished || query.property('doom:state') != 'casting'"
+            }
+          ],
+          "blend_transition": 0.15
+        },
+        "phase_shift": {
+          "animations": [
+            "phase_shift",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "kneeling": "query.property('doom:state') == 'kneeling'"
+            },
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "hover_idle": "(query.all_animations_finished || query.property('doom:state') != 'phase_shift') && query.property('doom:open_sky')"
+            },
+            {
+              "idle": "(query.all_animations_finished || query.property('doom:state') != 'phase_shift') && !query.property('doom:open_sky')"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "kneeling": {
+          "animations": [
+            "kneel_speech"
+          ],
+          "transitions": [
+            {
+              "kneel_wait": "query.property('doom:state') == 'kneel_wait'"
+            },
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "idle": "query.property('doom:state') == 'combat'"
+            }
+          ],
+          "blend_transition": 0.25
+        },
+        "kneel_wait": {
+          "animations": [
+            "kneel_wait"
+          ],
+          "transitions": [
+            {
+              "finale_hover": "query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "idle": "query.property('doom:state') == 'combat'"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "finale_hover": {
+          "animations": [
+            "finale_hover",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "finale_lift": "query.property('doom:state') == 'finale_lift'"
+            },
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "idle": "query.property('doom:state') == 'combat'"
+            }
+          ],
+          "blend_transition": 0.22
+        },
+        "finale_lift": {
+          "animations": [
+            "finale_lift",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "finale_slam": "query.property('doom:state') == 'finale_slam'"
+            },
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "idle": "query.property('doom:state') == 'combat'"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "finale_slam": {
+          "animations": [
+            "finale_slam",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "finale_orb": "query.property('doom:state') == 'finale_orb'"
+            },
+            {
+              "finale_hover": "query.all_animations_finished && query.property('doom:state') == 'finale_hover'"
+            },
+            {
+              "idle": "query.property('doom:state') == 'combat'"
+            }
+          ],
+          "blend_transition": 0.08
+        },
+        "finale_orb": {
+          "animations": [
+            "finale_orb",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "idle": "query.property('doom:state') == 'combat'"
+            }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    },
+    "controller.animation.dr_doom.combat": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "melee": "variable.attack_time > 0.0 && query.property('doom:state') == 'combat'"
+            }
+          ]
+        },
+        "melee": {
+          "animations": [
+            "melee_attack"
+          ],
+          "transitions": [
+            {
+              "default": "query.all_animations_finished || variable.attack_time <= 0.0 || query.property('doom:state') != 'combat'"
+            }
+          ],
+          "blend_transition": 0.1
+        }
+      }
+    }
+  }
+}

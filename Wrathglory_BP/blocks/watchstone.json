@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "doom:watchstone",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2.2
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6.5
+      },
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "doom:watchstone",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#DED5C1",
+      "minecraft:light_dampening": 15,
+      "minecraft:light_emission": 0
+    }
+  }
+}

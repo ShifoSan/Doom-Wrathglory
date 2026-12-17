@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "doom:gnarl_tether_hook",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/gnarl_tether"
+      },
+      "geometry": {
+        "default": "geometry.gnarl_tether_hook"
+      },
+      "scripts": {
+        "scale": "0.85"
+      },
+      "render_controllers": [
+        "controller.render.doom_gnarl_tether_hook"
+      ]
+    }
+  }
+}

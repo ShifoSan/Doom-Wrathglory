@@ -1,0 +1,29 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "doom:wrathglory_orb",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/wrathglory_orb"
+      },
+      "geometry": {
+        "default": "geometry.wrathglory_orb"
+      },
+      "animations": {
+        "spin": "animation.wrathglory_orb.spin"
+      },
+      "scripts": {
+        "scale": "1.25",
+        "animate": [
+          "spin"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.wrathglory_orb"
+      ]
+    }
+  }
+}

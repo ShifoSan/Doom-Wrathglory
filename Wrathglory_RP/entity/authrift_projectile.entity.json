@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "doom:authrift_projectile",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/authrift"
+      },
+      "geometry": {
+        "default": "geometry.doom_authrift_projectile"
+      },
+      "animations": {
+        "fly_spin": "animation.doom_authrift_projectile.fly_spin",
+        "return_spin": "animation.doom_authrift_projectile.return_spin",
+        "reconnect": "animation.doom_authrift_projectile.reconnect",
+        "flight_ctrl": "controller.animation.doom_authrift_projectile.flight"
+      },
+      "scripts": {
+        "scale": "0.95",
+        "animate": [
+          "flight_ctrl"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.doom_authrift_projectile"
+      ]
+    }
+  }
+}

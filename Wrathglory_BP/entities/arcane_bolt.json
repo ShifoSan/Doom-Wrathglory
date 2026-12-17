@@ -1,0 +1,67 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "doom:arcane_bolt",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "doom:despawn_now": {
+        "minecraft:instant_despawn": {}
+      }
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "width": 0.42,
+        "height": 0.42
+      },
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": {
+            "damage": 9,
+            "knockback": true,
+            "semi_random_diff_damage": false
+          },
+          "remove_on_hit": {}
+        },
+        "power": 1.65,
+        "gravity": 0.0,
+        "inertia": 1.0,
+        "liquid_inertia": 0.95,
+        "anchor": 1,
+        "offset": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "should_bounce": false,
+        "hit_sound": "firework.blast"
+      },
+      "minecraft:physics": {
+        "has_gravity": false
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:timer": {
+        "looping": false,
+        "time": 3.5,
+        "time_down_event": {
+          "event": "doom:despawn"
+        }
+      }
+    },
+    "events": {
+      "doom:despawn": {
+        "add": {
+          "component_groups": [
+            "doom:despawn_now"
+          ]
+        }
+      }
+    }
+  }
+}

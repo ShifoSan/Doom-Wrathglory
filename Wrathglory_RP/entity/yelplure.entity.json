@@ -1,0 +1,36 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "doom:yelplure",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/yelplure"
+      },
+      "geometry": {
+        "default": "geometry.yelplure"
+      },
+      "animations": {
+        "bait": "animation.yelplure.bait",
+        "terminator": "animation.yelplure.terminator",
+        "attack": "animation.yelplure.attack",
+        "general": "controller.animation.yelplure.general"
+      },
+      "scripts": {
+        "scale": "1.0",
+        "animate": [
+          "general"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.yelplure"
+      ],
+      "spawn_egg": {
+        "texture": "yelplure_spawn_egg",
+        "texture_index": 0
+      }
+    }
+  }
+}

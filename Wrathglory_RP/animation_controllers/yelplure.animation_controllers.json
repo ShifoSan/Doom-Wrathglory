@@ -1,0 +1,53 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.yelplure.general": {
+      "initial_state": "bait",
+      "states": {
+        "bait": {
+          "animations": [
+            "bait"
+          ],
+          "transitions": [
+            {
+              "attack": "q.property('doom:state') == 'attack'"
+            },
+            {
+              "terminator": "q.property('doom:state') == 'terminator'"
+            }
+          ],
+          "blend_transition": 0.14
+        },
+        "terminator": {
+          "animations": [
+            "terminator"
+          ],
+          "transitions": [
+            {
+              "attack": "q.property('doom:state') == 'attack'"
+            },
+            {
+              "bait": "q.property('doom:state') == 'bait'"
+            }
+          ],
+          "blend_transition": 0.1
+        },
+        "attack": {
+          "animations": [
+            "terminator",
+            "attack"
+          ],
+          "transitions": [
+            {
+              "terminator": "q.all_animations_finished || q.property('doom:state') == 'terminator'"
+            },
+            {
+              "bait": "q.property('doom:state') == 'bait'"
+            }
+          ],
+          "blend_transition": 0.08
+        }
+      }
+    }
+  }
+}

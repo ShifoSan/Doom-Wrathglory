@@ -1,0 +1,57 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.doombot.general": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "animations": [
+            "idle",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "walk": "query.modified_move_speed > 0.08"
+            }
+          ],
+          "blend_transition": 0.2
+        },
+        "walk": {
+          "animations": [
+            "walk",
+            "look_at_target"
+          ],
+          "transitions": [
+            {
+              "idle": "query.modified_move_speed <= 0.08"
+            }
+          ],
+          "blend_transition": 0.2
+        }
+      }
+    },
+    "controller.animation.doombot.combat": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "transitions": [
+            {
+              "melee": "variable.attack_time > 0.0"
+            }
+          ]
+        },
+        "melee": {
+          "animations": [
+            "melee_attack"
+          ],
+          "transitions": [
+            {
+              "default": "query.all_animations_finished || variable.attack_time <= 0.0"
+            }
+          ],
+          "blend_transition": 0.1
+        }
+      }
+    }
+  }
+}

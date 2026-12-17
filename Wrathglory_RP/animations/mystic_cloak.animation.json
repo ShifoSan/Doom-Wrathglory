@@ -1,0 +1,38 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.doom_mystic_cloak.flow": {
+      "loop": true,
+      "bones": {
+        "hood": {
+          "scale": [
+            1.02,
+            1.02,
+            1.02
+          ]
+        },
+        "cape_top": {
+          "rotation": [
+            "8.0 + math.clamp(q.ground_speed * 2.6, 0, 26) + (!q.is_on_ground ? 12.0 : 0.0) + math.sin(q.life_time * 120) * 2.2",
+            0,
+            "math.cos(q.life_time * 95) * 1.2"
+          ]
+        },
+        "cape_mid": {
+          "rotation": [
+            "5.0 + math.clamp(q.ground_speed * 1.8, 0, 18) + (!q.is_on_ground ? 8.0 : 0.0) + math.sin(q.life_time * 120 - 55) * 3.2",
+            0,
+            "math.sin(q.life_time * 95 - 40) * 1.8"
+          ]
+        },
+        "cape_bottom": {
+          "rotation": [
+            "4.0 + math.clamp(q.ground_speed * 1.5, 0, 14) + (!q.is_on_ground ? 7.0 : 0.0) + math.sin(q.life_time * 120 - 110) * 4.2",
+            0,
+            "math.cos(q.life_time * 95 - 80) * 2.4"
+          ]
+        }
+      }
+    }
+  }
+}

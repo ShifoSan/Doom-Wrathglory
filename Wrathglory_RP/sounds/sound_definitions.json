@@ -1,0 +1,368 @@
+{
+  "format_version": "1.20.20",
+  "sound_definitions": {
+    "doom:vo.summon_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.summon_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/summon_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.summon_02": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.summon_02",
+      "sounds": [
+        {
+          "name": "sounds/doom/summon_02",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.phase2_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.phase2_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/phase2_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.phase2_02": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.phase2_02",
+      "sounds": [
+        {
+          "name": "sounds/doom/phase2_02",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.phase3_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.phase3_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/phase3_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.phase3_02": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.phase3_02",
+      "sounds": [
+        {
+          "name": "sounds/doom/phase3_02",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.atk_blast_02": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.atk_blast_02",
+      "sounds": [
+        {
+          "name": "sounds/doom/atk_blast_02",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.atk_shield_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.atk_shield_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/atk_shield_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.atk_snare_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.atk_snare_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/atk_snare_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.atk_clone_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.atk_clone_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/atk_clone_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.atk_ult_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.atk_ult_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/atk_ult_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.adapt_dps_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.adapt_dps_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/adapt_dps_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.adapt_kite_02": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.adapt_kite_02",
+      "sounds": [
+        {
+          "name": "sounds/doom/adapt_kite_02",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.adapt_totem_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.adapt_totem_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/adapt_totem_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.env_water_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.env_water_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/env_water_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.env_cave_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.env_cave_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/env_cave_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.kill_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.kill_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/kill_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.death_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.death_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/death_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.egg_horn_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.egg_horn_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/egg_horn_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.egg_reed_01": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.egg_reed_01",
+      "sounds": [
+        {
+          "name": "sounds/doom/egg_reed_01",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.finale_laugh": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.finale_laugh",
+      "sounds": [
+        {
+          "name": "sounds/doom/finale_laugh",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:vo.finale_twist": {
+      "category": "hostile",
+      "subtitle": "subtitle.doom.finale_twist",
+      "sounds": [
+        {
+          "name": "sounds/doom/finale_twist",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom.bgm.iron_monarch": {
+      "category": "music",
+      "sounds": [
+        {
+          "name": "sounds/doom/bgm_iron_monarch",
+          "stream": true
+        }
+      ],
+      "min_distance": 100.0,
+      "max_distance": 128.0
+    },
+    "doom:authrift.spin_in_1": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/doom/authrift_spinning",
+          "stream": false
+        }
+      ],
+      "min_distance": 16.0,
+      "max_distance": 40.0
+    },
+    "doom:authrift.spin_in_2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/doom/authrift_spinning",
+          "stream": false
+        }
+      ],
+      "min_distance": 16.0,
+      "max_distance": 40.0
+    },
+    "doom:authrift.spin_in_3": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/doom/authrift_spinning",
+          "stream": false
+        }
+      ],
+      "min_distance": 16.0,
+      "max_distance": 40.0
+    },
+    "doom:authrift.spin_loop_1": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/doom/authrift_spinning",
+          "stream": false
+        }
+      ],
+      "min_distance": 16.0,
+      "max_distance": 40.0
+    },
+    "doom:authrift.spin_loop_2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/doom/authrift_spinning",
+          "stream": false
+        }
+      ],
+      "min_distance": 16.0,
+      "max_distance": 40.0
+    },
+    "doom:authrift.spin_out_1": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/doom/authrift_spinning",
+          "stream": false
+        }
+      ],
+      "min_distance": 16.0,
+      "max_distance": 40.0
+    },
+    "doom:authrift.spin_out_2": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/doom/authrift_spinning",
+          "stream": false
+        }
+      ],
+      "min_distance": 16.0,
+      "max_distance": 40.0
+    },
+    "doom:authrift.spin_out_3": {
+      "category": "player",
+      "sounds": [
+        {
+          "name": "sounds/doom/authrift_spinning",
+          "stream": false
+        }
+      ],
+      "min_distance": 16.0,
+      "max_distance": 40.0
+    }
+  }
+}

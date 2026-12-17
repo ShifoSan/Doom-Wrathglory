@@ -1,0 +1,17 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.arcane_bolt.spin": {
+      "loop": true,
+      "bones": {
+        "core": {
+          "rotation": [
+            "query.life_time * 360",
+            "query.life_time * 540",
+            "query.life_time * 420"
+          ]
+        }
+      }
+    }
+  }
+}

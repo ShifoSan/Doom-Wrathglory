@@ -1,0 +1,35 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "doom:shunstone_boots_craft"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "P P",
+      " O "
+    ],
+    "key": {
+      "P": {
+        "item": "doom:pik"
+      },
+      "O": {
+        "item": "doom:ocularite"
+      }
+    },
+    "unlock": [
+      {
+        "item": "doom:pik"
+      },
+      {
+        "item": "doom:ocularite"
+      }
+    ],
+    "result": {
+      "item": "doom:shunstone_boots",
+      "count": 1
+    }
+  }
+}

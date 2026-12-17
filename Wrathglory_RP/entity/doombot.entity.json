@@ -1,0 +1,39 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "doom:doombot",
+      "materials": {
+        "default": "entity_emissive_alpha"
+      },
+      "textures": {
+        "default": "textures/entity/doombot"
+      },
+      "geometry": {
+        "default": "geometry.dr_doom"
+      },
+      "animations": {
+        "idle": "animation.dr_doom.idle",
+        "walk": "animation.dr_doom.walk",
+        "melee_attack": "animation.dr_doom.melee_attack",
+        "look_at_target": "animation.dr_doom.look_at_target",
+        "general": "controller.animation.doombot.general",
+        "combat": "controller.animation.doombot.combat"
+      },
+      "scripts": {
+        "scale": "1.02",
+        "animate": [
+          "general",
+          "combat"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.dr_doom"
+      ],
+      "spawn_egg": {
+        "texture": "doombot_spawn_egg",
+        "texture_index": 0
+      }
+    }
+  }
+}

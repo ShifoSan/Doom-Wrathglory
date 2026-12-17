@@ -1,0 +1,50 @@
+{
+  "resource_pack_name": "doom_wrathglory",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "doom:badrock": {
+      "textures": "textures/blocks/badrock"
+    },
+    "doom:ocularite": {
+      "textures": "textures/blocks/ocularite"
+    },
+    "doom:pellucidite": {
+      "textures": "textures/blocks/pellucidite"
+    },
+    "doom:shunstone": {
+      "textures": "textures/blocks/shunstone"
+    },
+    "doom:void_canopy": {
+      "textures": "textures/blocks/void_canopy"
+    },
+    "doom:pallidstone": {
+      "textures": "textures/blocks/pallidstone"
+    },
+    "doom:watchstone": {
+      "textures": "textures/blocks/watchstone"
+    },
+    "doom:void_veil": {
+      "textures": "textures/blocks/void_canopy"
+    },
+    "doom:urba_log": {
+      "textures": "textures/blocks/urba_log"
+    },
+    "doom:urba_log_top": {
+      "textures": "textures/blocks/urba_log_top"
+    },
+    "doom:urba_leaves": {
+      "textures": "textures/blocks/urba_leaves"
+    },
+    "doom:urba_sapling": {
+      "textures": "textures/blocks/urba_sapling"
+    },
+    "doom_lampadia_portal": {
+      "textures": "textures/blocks/lampadia_portal"
+    },
+    "doom_citadel_portal": {
+      "textures": "textures/blocks/citadel_portal"
+    }
+  }
+}

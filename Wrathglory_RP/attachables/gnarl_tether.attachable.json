@@ -1,0 +1,38 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "doom:gnarl_tether",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/entity/gnarl_tether",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.gnarl_tether"
+      },
+      "animations": {
+        "first_person": "animation.doom_gnarl_tether.first_person",
+        "third_person": "animation.doom_gnarl_tether.third_person",
+        "idle": "animation.doom_gnarl_tether.idle"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "first_person": "c.is_first_person"
+          },
+          {
+            "third_person": "!c.is_first_person"
+          },
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.doom_gnarl_tether"
+      ]
+    }
+  }
+}

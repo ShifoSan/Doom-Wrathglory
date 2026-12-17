@@ -1,0 +1,424 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.gnarl_tether",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 1.5,
+        "visible_bounds_height": 2.0,
+        "visible_bounds_offset": [
+          0,
+          0.7,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "rightItem",
+          "pivot": [
+            0,
+            4,
+            0
+          ],
+          "binding": "q.item_slot_to_bone_name(c.item_slot)"
+        },
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "parent": "rightItem"
+        },
+        {
+          "name": "tether_handle",
+          "pivot": [
+            0,
+            4,
+            0
+          ],
+          "parent": "root",
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                0,
+                -1.5
+              ],
+              "size": [
+                3,
+                2,
+                3
+              ],
+              "uv": [
+                28,
+                9
+              ]
+            },
+            {
+              "origin": [
+                -1,
+                2,
+                -1
+              ],
+              "size": [
+                2,
+                7,
+                2
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -1.5,
+                4,
+                -0.5
+              ],
+              "size": [
+                1,
+                2,
+                1
+              ],
+              "uv": [
+                12,
+                15
+              ]
+            },
+            {
+              "origin": [
+                0.5,
+                6,
+                -1.2
+              ],
+              "size": [
+                1,
+                2,
+                1
+              ],
+              "uv": [
+                16,
+                15
+              ]
+            },
+            {
+              "origin": [
+                -2,
+                9,
+                -2
+              ],
+              "size": [
+                4,
+                2,
+                4
+              ],
+              "uv": [
+                26,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "rope_spool",
+          "pivot": [
+            0,
+            5.5,
+            1.5
+          ],
+          "parent": "tether_handle",
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                3,
+                1
+              ],
+              "size": [
+                3,
+                5,
+                2
+              ],
+              "uv": [
+                16,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -0.5,
+                8,
+                1
+              ],
+              "size": [
+                1,
+                4,
+                1
+              ],
+              "uv": [
+                52,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "hook_head",
+          "pivot": [
+            0,
+            11,
+            0
+          ],
+          "parent": "tether_handle",
+          "cubes": [
+            {
+              "origin": [
+                -1,
+                11,
+                -1
+              ],
+              "size": [
+                2,
+                6,
+                2
+              ],
+              "uv": [
+                8,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -1.5,
+                16,
+                -1.5
+              ],
+              "size": [
+                3,
+                2,
+                3
+              ],
+              "uv": [
+                40,
+                9
+              ]
+            },
+            {
+              "origin": [
+                -0.5,
+                18,
+                -0.5
+              ],
+              "size": [
+                1,
+                2,
+                1
+              ],
+              "uv": [
+                20,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "prong_front",
+          "pivot": [
+            0,
+            17,
+            -1
+          ],
+          "parent": "hook_head",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.5,
+                16,
+                -4.5
+              ],
+              "size": [
+                1,
+                2,
+                4
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -0.5,
+                12.5,
+                -5.5
+              ],
+              "size": [
+                1,
+                4,
+                2
+              ],
+              "uv": [
+                10,
+                9
+              ]
+            },
+            {
+              "origin": [
+                -0.5,
+                12,
+                -4.0
+              ],
+              "size": [
+                1,
+                1,
+                2
+              ],
+              "uv": [
+                56,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "prong_back_left",
+          "pivot": [
+            0,
+            17,
+            0
+          ],
+          "parent": "hook_head",
+          "rotation": [
+            0,
+            120,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.5,
+                16,
+                -4.5
+              ],
+              "size": [
+                1,
+                2,
+                4
+              ],
+              "uv": [
+                52,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -0.5,
+                12.5,
+                -5.5
+              ],
+              "size": [
+                1,
+                4,
+                2
+              ],
+              "uv": [
+                16,
+                9
+              ]
+            },
+            {
+              "origin": [
+                -0.5,
+                12,
+                -4.0
+              ],
+              "size": [
+                1,
+                1,
+                2
+              ],
+              "uv": [
+                0,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "prong_back_right",
+          "pivot": [
+            0,
+            17,
+            0
+          ],
+          "parent": "hook_head",
+          "rotation": [
+            0,
+            -120,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.5,
+                16,
+                -4.5
+              ],
+              "size": [
+                1,
+                2,
+                4
+              ],
+              "uv": [
+                0,
+                9
+              ]
+            },
+            {
+              "origin": [
+                -0.5,
+                12.5,
+                -5.5
+              ],
+              "size": [
+                1,
+                4,
+                2
+              ],
+              "uv": [
+                22,
+                9
+              ]
+            },
+            {
+              "origin": [
+                -0.5,
+                12,
+                -4.0
+              ],
+              "size": [
+                1,
+                1,
+                2
+              ],
+              "uv": [
+                6,
+                15
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "doom:gnarlfin",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false,
+      "properties": {
+        "doom:state": {
+          "type": "enum",
+          "values": [
+            "idle",
+            "hopping",
+            "hanging",
+            "grabbing",
+            "reeling"
+          ],
+          "default": "idle",
+          "client_sync": true
+        },
+        "doom:tongue_len": {
+          "type": "float",
+          "range": [
+            0.0,
+            16.0
+          ],
+          "default": 0.0,
+          "client_sync": true
+        },
+        "doom:tongue_pitch": {
+          "type": "float",
+          "range": [
+            -90.0,
+            90.0
+          ],
+          "default": 0.0,
+          "client_sync": true
+        }
+      }
+    },
+    "component_groups": {
+      "doom:physics_ground": {
+        "minecraft:physics": {
+          "has_gravity": true,
+          "has_collision": true
+        }
+      },
+      "doom:physics_hanging": {
+        "minecraft:physics": {
+          "has_gravity": false,
+          "has_collision": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "gnarlfin",
+          "lampadia_mob",
+          "mob"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.68,
+        "height": 1.75
+      },
+      "minecraft:health": {
+        "value": 18,
+        "max": 18
+      },
+      "minecraft:knockback_resistance": {
+        "value": 0.25
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "fall",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:experience_reward": {
+        "on_death": "6"
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": {
+          "min_distance": 72,
+          "max_distance": 112
+        }
+      }
+    },
+    "events": {
+      "minecraft:entity_spawned": {
+        "add": {
+          "component_groups": [
+            "doom:physics_ground"
+          ]
+        },
+        "set_property": {
+          "doom:state": "idle",
+          "doom:tongue_len": 0.0,
+          "doom:tongue_pitch": 0.0
+        }
+      },
+      "doom:start_hang": {
+        "remove": {
+          "component_groups": [
+            "doom:physics_ground"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:physics_hanging"
+          ]
+        },
+        "set_property": {
+          "doom:state": "hanging"
+        }
+      },
+      "doom:stop_hang": {
+        "remove": {
+          "component_groups": [
+            "doom:physics_hanging"
+          ]
+        },
+        "add": {
+          "component_groups": [
+            "doom:physics_ground"
+          ]
+        },
+        "set_property": {
+          "doom:state": "idle",
+          "doom:tongue_len": 0.0
+        }
+      }
+    }
+  }
+}

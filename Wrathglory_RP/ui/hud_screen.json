@@ -1,0 +1,69 @@
+{
+  "namespace": "hud",
+  "authrift_crosshair_aim": {
+    "type": "image",
+    "texture": "textures/ui/authrift_crosshair",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "offset": [
+      0,
+      0
+    ],
+    "size": [
+      25,
+      25
+    ],
+    "layer": 60,
+    "bindings": [
+      {
+        "binding_name": "#hud_title_text_string"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#hud_title_text_string = '§1§a')",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "authrift_crosshair_ready": {
+    "type": "image",
+    "texture": "textures/ui/authrift_crosshair_ready",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "offset": [
+      0,
+      0
+    ],
+    "size": [
+      25,
+      25
+    ],
+    "layer": 61,
+    "bindings": [
+      {
+        "binding_name": "#hud_title_text_string"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(#hud_title_text_string = '§2§a')",
+        "target_property_name": "#visible"
+      }
+    ]
+  },
+  "root_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "authrift_crosshair_aim@hud.authrift_crosshair_aim": {}
+          },
+          {
+            "authrift_crosshair_ready@hud.authrift_crosshair_ready": {}
+          }
+        ]
+      }
+    ]
+  }
+}

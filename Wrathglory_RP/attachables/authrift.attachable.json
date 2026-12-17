@@ -1,0 +1,45 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "doom:authrift",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/entity/authrift",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.doom_authrift"
+      },
+      "animations": {
+        "first_person": "animation.doom_authrift.first_person",
+        "third_person": "animation.doom_authrift.third_person",
+        "idle_closed": "animation.doom_authrift.idle_closed",
+        "charge_hover": "animation.doom_authrift.charge_hover",
+        "charge_ctrl": "controller.animation.doom_authrift.charge",
+        "melee_swing_a": "animation.doom_authrift.melee_swing_a",
+        "melee_swing_b": "animation.doom_authrift.melee_swing_b"
+      },
+      "scripts": {
+        "pre_animation": [
+          "v.is_enchanted = q.is_enchanted;"
+        ],
+        "animate": [
+          {
+            "first_person": "c.is_first_person"
+          },
+          {
+            "third_person": "!c.is_first_person"
+          },
+          "charge_ctrl"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.doom_authrift"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Doom: Wrathglory BP (v0.9.3)",
+    "description": "Milestone 5 BP (v0.9.3): Fixed Gnarl-Tether (visible 3D hook + taut braided rope string + smooth 1-tick velocity-regulated grapple & fall protection), fixed Tower-Top Hanging Citadel Portal (visible animated Beacon Rift block, self-healing structure, and fixed tick-parity modulo bug across all Lampadia & Mystic Cloak intervals).",
+    "uuid": "b8e2c410-9a14-4d6f-82c1-701e9b3c0101",
+    "version": [
+      0,
+      9,
+      3
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      50
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b8e2c410-9a14-4d6f-82c1-701e9b3c0102",
+      "version": [
+        0,
+        9,
+        3
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "b8e2c410-9a14-4d6f-82c1-701e9b3c0103",
+      "version": [
+        0,
+        9,
+        3
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.10.0"
+    },
+    {
+      "uuid": "a4d9f120-7c3b-4e8a-91d2-501f8a2b0101",
+      "version": [
+        0,
+        9,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "doom:gnarl_tether_craft"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "P",
+      "S",
+      "L"
+    ],
+    "key": {
+      "P": {
+        "item": "doom:pik"
+      },
+      "S": {
+        "item": "minecraft:string"
+      },
+      "L": {
+        "item": "minecraft:leather"
+      }
+    },
+    "unlock": [
+      {
+        "item": "doom:pik"
+      }
+    ],
+    "result": {
+      "item": "doom:gnarl_tether",
+      "count": 1
+    }
+  }
+}

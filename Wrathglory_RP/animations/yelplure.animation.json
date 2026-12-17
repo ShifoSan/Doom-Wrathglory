@@ -1,0 +1,263 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.yelplure.bait": {
+      "loop": true,
+      "bones": {
+        "body_root": {
+          "position": [
+            0,
+            "math.sin(q.life_time * 85) * 1.8",
+            0
+          ],
+          "rotation": [
+            "math.sin(q.life_time * 65) * 2.0",
+            0,
+            "math.cos(q.life_time * 55) * 2.2"
+          ]
+        },
+        "arm_left": {
+          "rotation": [
+            "-10 + math.sin(q.life_time * 75) * 3",
+            0,
+            "6 + math.cos(q.life_time * 75) * 2"
+          ]
+        },
+        "arm_right": {
+          "rotation": [
+            "-10 - math.sin(q.life_time * 75) * 3",
+            0,
+            "-6 - math.cos(q.life_time * 75) * 2"
+          ]
+        },
+        "robe_front": {
+          "rotation": [
+            "-4 + math.sin(q.life_time * 95) * 3.5",
+            0,
+            0
+          ]
+        },
+        "robe_back": {
+          "rotation": [
+            "4 - math.sin(q.life_time * 95) * 3.5",
+            0,
+            0
+          ]
+        },
+        "leg_left": {
+          "rotation": [
+            "8 + math.sin(q.life_time * 85) * 4",
+            0,
+            2
+          ]
+        },
+        "leg_right": {
+          "rotation": [
+            "4 - math.sin(q.life_time * 85) * 4",
+            0,
+            -2
+          ]
+        },
+        "jaw": {
+          "rotation": [
+            "22 + math.sin(q.life_time * 95) * 20",
+            0,
+            0
+          ]
+        },
+        "glowstone": {
+          "rotation": [
+            "q.life_time * 35",
+            "q.life_time * 55",
+            0
+          ],
+          "scale": [
+            "0.95 + math.sin(q.life_time * 180) * 0.08",
+            "0.95 + math.sin(q.life_time * 180) * 0.08",
+            "0.95 + math.sin(q.life_time * 180) * 0.08"
+          ]
+        }
+      }
+    },
+    "animation.yelplure.terminator": {
+      "loop": true,
+      "bones": {
+        "body_root": {
+          "position": [
+            0,
+            "2.5 + math.sin(q.life_time * 380) * 1.4",
+            0
+          ],
+          "rotation": [
+            "18 + math.sin(q.life_time * 420) * 3.5",
+            0,
+            "math.sin(q.life_time * 540) * 4.5"
+          ]
+        },
+        "head": {
+          "rotation": [
+            "-14 + math.sin(q.life_time * 680) * 4",
+            "math.cos(q.life_time * 590) * 5",
+            "math.sin(q.life_time * 720) * 6"
+          ]
+        },
+        "jaw": {
+          "rotation": [
+            "54 + math.sin(q.life_time * 620) * 6",
+            0,
+            0
+          ]
+        },
+        "glowstone": {
+          "rotation": [
+            "q.life_time * 140",
+            "q.life_time * 220",
+            0
+          ],
+          "scale": [
+            1.15,
+            1.15,
+            1.15
+          ]
+        },
+        "arm_left": {
+          "rotation": [
+            "-84 + math.sin(q.life_time * 440) * 14",
+            0,
+            12
+          ]
+        },
+        "forearm_left": {
+          "rotation": [
+            "-18 + math.cos(q.life_time * 440) * 12",
+            0,
+            0
+          ]
+        },
+        "arm_right": {
+          "rotation": [
+            "-84 - math.sin(q.life_time * 440) * 14",
+            0,
+            -12
+          ]
+        },
+        "forearm_right": {
+          "rotation": [
+            "-18 - math.cos(q.life_time * 440) * 12",
+            0,
+            0
+          ]
+        },
+        "robe_front": {
+          "rotation": [
+            "16 + math.sin(q.life_time * 460) * 8",
+            0,
+            0
+          ]
+        },
+        "robe_back": {
+          "rotation": [
+            "32 + math.cos(q.life_time * 460) * 10",
+            0,
+            0
+          ]
+        },
+        "leg_left": {
+          "rotation": [
+            "28 + math.sin(q.life_time * 420) * 10",
+            0,
+            5
+          ]
+        },
+        "leg_right": {
+          "rotation": [
+            "22 - math.sin(q.life_time * 420) * 10",
+            0,
+            -5
+          ]
+        }
+      }
+    },
+    "animation.yelplure.attack": {
+      "animation_length": 0.42,
+      "bones": {
+        "torso_upper": {
+          "rotation": {
+            "0.0": [
+              10,
+              0,
+              0
+            ],
+            "0.14": [
+              32,
+              0,
+              0
+            ],
+            "0.42": [
+              14,
+              0,
+              0
+            ]
+          }
+        },
+        "arm_left": {
+          "rotation": {
+            "0.0": [
+              -115,
+              0,
+              20
+            ],
+            "0.15": [
+              -30,
+              -18,
+              8
+            ],
+            "0.42": [
+              -84,
+              0,
+              12
+            ]
+          }
+        },
+        "arm_right": {
+          "rotation": {
+            "0.0": [
+              -115,
+              0,
+              -20
+            ],
+            "0.15": [
+              -30,
+              18,
+              -8
+            ],
+            "0.42": [
+              -84,
+              0,
+              -12
+            ]
+          }
+        },
+        "jaw": {
+          "rotation": {
+            "0.0": [
+              64,
+              0,
+              0
+            ],
+            "0.16": [
+              12,
+              0,
+              0
+            ],
+            "0.42": [
+              54,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

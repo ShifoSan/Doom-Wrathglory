@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block": {
+    "description": {
+      "identifier": "doom:pellucidite",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.85
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.5
+      },
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "doom:pellucidite",
+          "render_method": "blend",
+          "ambient_occlusion": false
+        }
+      },
+      "minecraft:map_color": "#EDF3F7",
+      "minecraft:light_dampening": 0,
+      "minecraft:light_emission": 0
+    }
+  }
+}
